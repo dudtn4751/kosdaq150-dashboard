@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 11:31",
+  "updated": "2026-11-29 10:03",
   "date": "2026-11-27",
   "kospi": {
     "close": 4915.68,
@@ -5203,11 +5203,11 @@
     "거래량"
   ],
   "overseas": {
-    "avg": NaN
+    "avg": 2.25
   },
   "regime": {
     "label": "Risk-on",
-    "score": 78.0,
+    "score": 65.0,
     "coverage": 100,
     "components": [
       {
@@ -5224,15 +5224,15 @@
       },
       {
         "name": "거래대금 증감",
-        "score": 100,
+        "score": 50.0,
         "weight": 1.0,
-        "detail": "전일 대비 평균 +95.1%"
+        "detail": "전일 대비 평균 +0.0%"
       },
       {
         "name": "외국인 시각",
-        "score": 100,
+        "score": 61.0,
         "weight": 1.1,
-        "detail": "해외상장 간밤 평균 +nan%"
+        "detail": "해외상장 간밤 평균 +2.2%"
       },
       {
         "name": "글로벌 매크로",
