@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-30 10:54",
-  "date": "2026-11-30",
+  "updated": "2026-12-01 18:44",
+  "date": "2026-12-01",
   "drivers": {
     "brent": {
       "name": "브렌트유",
       "unit": "$/bbl",
       "source": "yfinance",
-      "last": 90.85,
-      "chg_5d": -1.9,
-      "chg_20d": -22.8,
-      "trend_z": -1.56,
+      "last": 89.01,
+      "chg_5d": -0.4,
+      "chg_20d": -15.0,
+      "trend_z": -1.78,
       "affects": [
         {
           "sector": "에너지",
@@ -29,40 +29,40 @@
       "name": "WTI유",
       "unit": "$/bbl",
       "source": "yfinance",
-      "last": 83.28,
-      "chg_5d": -0.8,
-      "chg_20d": -20.0,
-      "trend_z": -1.48,
+      "last": 83.17,
+      "chg_5d": 3.7,
+      "chg_20d": -13.8,
+      "trend_z": -1.45,
       "affects": []
     },
     "rbob": {
       "name": "RBOB 가솔린",
       "unit": "$/gal",
       "source": "yfinance",
-      "last": 2.44,
-      "chg_5d": -2.4,
-      "chg_20d": -26.2,
-      "trend_z": -1.73,
+      "last": 2.46,
+      "chg_5d": 2.4,
+      "chg_20d": -15.1,
+      "trend_z": -1.61,
       "affects": []
     },
     "heating_oil": {
       "name": "난방유(디젤)",
       "unit": "$/gal",
       "source": "yfinance",
-      "last": 3.69,
-      "chg_5d": -5.9,
-      "chg_20d": -22.9,
-      "trend_z": -2.12,
+      "last": 3.64,
+      "chg_5d": -1.6,
+      "chg_20d": -17.7,
+      "trend_z": -2.11,
       "affects": []
     },
     "natgas": {
       "name": "천연가스",
       "unit": "$/MMBtu",
       "source": "yfinance",
-      "last": 3.42,
-      "chg_5d": 0.3,
-      "chg_20d": 18.1,
-      "trend_z": 1.81,
+      "last": 3.45,
+      "chg_5d": 8.2,
+      "chg_20d": 20.7,
+      "trend_z": 1.85,
       "affects": [
         {
           "sector": "유틸리티",
@@ -78,10 +78,10 @@
       "name": "원/달러",
       "unit": "원",
       "source": "yfinance",
-      "last": 1340.28,
-      "chg_5d": -0.3,
-      "chg_20d": 1.1,
-      "trend_z": -0.27,
+      "last": 1326.23,
+      "chg_5d": -1.1,
+      "chg_20d": -1.4,
+      "trend_z": -1.22,
       "affects": [
         {
           "sector": "산업재",
@@ -101,20 +101,20 @@
       "name": "달러/엔",
       "unit": "엔",
       "source": "yfinance",
-      "last": 159.5,
-      "chg_5d": 0.4,
+      "last": 159.79,
+      "chg_5d": 0.5,
       "chg_20d": 1.2,
-      "trend_z": 1.11,
+      "trend_z": 1.27,
       "affects": []
     },
     "copper": {
       "name": "구리(경기)",
       "unit": "$/lb",
       "source": "yfinance",
-      "last": 5.59,
-      "chg_5d": 2.0,
-      "chg_20d": -13.5,
-      "trend_z": -2.05,
+      "last": 5.61,
+      "chg_5d": -0.3,
+      "chg_20d": -14.3,
+      "trend_z": -1.87,
       "affects": [
         {
           "sector": "소재",
@@ -130,10 +130,10 @@
       "name": "알루미늄",
       "unit": "$/t",
       "source": "yfinance",
-      "last": 2772.25,
-      "chg_5d": -3.1,
-      "chg_20d": -16.3,
-      "trend_z": -2.38,
+      "last": 2790.75,
+      "chg_5d": -3.7,
+      "chg_20d": -15.8,
+      "trend_z": -2.19,
       "affects": [
         {
           "sector": "자유소비재",
@@ -145,10 +145,10 @@
       "name": "대두",
       "unit": "c/bu",
       "source": "yfinance",
-      "last": 1269.5,
-      "chg_5d": 4.0,
-      "chg_20d": 3.9,
-      "trend_z": 0.18,
+      "last": 1256.0,
+      "chg_5d": 2.2,
+      "chg_20d": 4.3,
+      "trend_z": -0.13,
       "affects": []
     },
     "wheat": {
@@ -156,49 +156,49 @@
       "unit": "c/bu",
       "source": "yfinance",
       "last": 593.5,
-      "chg_5d": 3.4,
-      "chg_20d": -1.7,
-      "trend_z": -0.99,
+      "chg_5d": 2.9,
+      "chg_20d": -2.1,
+      "trend_z": -0.94,
       "affects": []
     },
     "corn": {
       "name": "옥수수",
       "unit": "c/bu",
       "source": "yfinance",
-      "last": 463.5,
-      "chg_5d": 6.7,
-      "chg_20d": 3.5,
-      "trend_z": -0.43,
+      "last": 457.75,
+      "chg_5d": 5.4,
+      "chg_20d": 2.1,
+      "trend_z": -0.56,
       "affects": []
     },
     "sugar": {
       "name": "설탕",
       "unit": "c/lb",
       "source": "yfinance",
-      "last": 18.81,
-      "chg_5d": 9.6,
-      "chg_20d": -3.4,
-      "trend_z": -0.01,
+      "last": 18.74,
+      "chg_5d": 6.4,
+      "chg_20d": -1.7,
+      "trend_z": -0.08,
       "affects": []
     },
     "cocoa": {
       "name": "코코아",
       "unit": "$/t",
       "source": "yfinance",
-      "last": 5385.0,
-      "chg_5d": 6.4,
-      "chg_20d": -1.3,
-      "trend_z": -0.38,
+      "last": 5074.0,
+      "chg_5d": -1.0,
+      "chg_20d": -7.0,
+      "trend_z": -1.31,
       "affects": []
     },
     "lithium": {
       "name": "리튬(LIT ETF)",
       "unit": "$",
       "source": "yfinance",
-      "last": 55.27,
-      "chg_5d": 1.7,
-      "chg_20d": -9.3,
-      "trend_z": -1.54,
+      "last": 56.16,
+      "chg_5d": 8.0,
+      "chg_20d": -6.1,
+      "trend_z": -1.35,
       "affects": [
         {
           "sector": "소재",
@@ -210,10 +210,10 @@
       "name": "철강(SLX ETF)",
       "unit": "$",
       "source": "yfinance",
-      "last": 93.12,
-      "chg_5d": 2.6,
-      "chg_20d": -8.1,
-      "trend_z": -1.5,
+      "last": 94.12,
+      "chg_5d": 8.0,
+      "chg_20d": -5.3,
+      "trend_z": -1.29,
       "affects": [
         {
           "sector": "소재",
@@ -229,10 +229,10 @@
       "name": "반도체(SOX 지수)",
       "unit": "pt",
       "source": "yfinance",
-      "last": 9186.71,
-      "chg_5d": -2.5,
-      "chg_20d": -20.2,
-      "trend_z": -1.61,
+      "last": 9438.71,
+      "chg_5d": 12.3,
+      "chg_20d": -11.7,
+      "trend_z": -1.36,
       "affects": [
         {
           "sector": "정보기술",
@@ -244,9 +244,9 @@
       "name": "금(기판 원가)",
       "unit": "$/oz",
       "source": "yfinance",
-      "last": 3702.9,
-      "chg_5d": 5.3,
-      "chg_20d": -5.0,
+      "last": 3684.4,
+      "chg_5d": 0.9,
+      "chg_20d": -7.2,
       "trend_z": -1.62,
       "affects": [
         {
@@ -263,10 +263,10 @@
       "name": "철광석",
       "unit": "$/t",
       "source": "yfinance",
-      "last": 90.69,
-      "chg_5d": -0.2,
-      "chg_20d": -0.0,
-      "trend_z": -0.8,
+      "last": 90.71,
+      "chg_5d": 0.0,
+      "chg_20d": 0.0,
+      "trend_z": -0.77,
       "affects": [
         {
           "sector": "소재",
@@ -278,10 +278,10 @@
       "name": "건화물 운임(BDRY)",
       "unit": "$",
       "source": "yfinance",
-      "last": 12.84,
-      "chg_5d": 3.3,
-      "chg_20d": 3.0,
-      "trend_z": -0.71,
+      "last": 13.01,
+      "chg_5d": 7.3,
+      "chg_20d": 6.7,
+      "trend_z": -0.56,
       "affects": [
         {
           "sector": "산업재",
@@ -293,10 +293,10 @@
       "name": "탱커 운임(BWET)",
       "unit": "$",
       "source": "yfinance",
-      "last": 839.8,
-      "chg_5d": 13.4,
-      "chg_20d": -11.5,
-      "trend_z": 0.41,
+      "last": 846.81,
+      "chg_5d": 13.5,
+      "chg_20d": -12.6,
+      "trend_z": 0.43,
       "affects": [
         {
           "sector": "산업재",
@@ -308,10 +308,10 @@
       "name": "가솔린 크랙스프레드",
       "unit": "$/bbl",
       "source": "derived",
-      "last": 19.32,
-      "chg_5d": -8.6,
-      "chg_20d": -44.8,
-      "trend_z": -1.44,
+      "last": 20.29,
+      "chg_5d": -2.7,
+      "chg_20d": -19.9,
+      "trend_z": -1.31,
       "affects": [
         {
           "sector": "에너지",
@@ -323,10 +323,10 @@
       "name": "디젤 크랙스프레드",
       "unit": "$/bbl",
       "source": "derived",
-      "last": 71.75,
-      "chg_5d": -11.1,
-      "chg_20d": -26.1,
-      "trend_z": -2.23,
+      "last": 69.58,
+      "chg_5d": -7.4,
+      "chg_20d": -22.0,
+      "trend_z": -2.25,
       "affects": [
         {
           "sector": "에너지",
@@ -338,10 +338,10 @@
       "name": "원/엔(100엔)",
       "unit": "원",
       "source": "derived",
-      "last": 840.3,
-      "chg_5d": -0.7,
-      "chg_20d": -0.0,
-      "trend_z": -0.87,
+      "last": 829.99,
+      "chg_5d": -1.6,
+      "chg_20d": -2.5,
+      "trend_z": -1.54,
       "affects": [
         {
           "sector": "자유소비재",
@@ -353,10 +353,10 @@
       "name": "곡물 원가바스켓",
       "unit": "z",
       "source": "derived",
-      "last": -0.55,
+      "last": -0.82,
       "chg_5d": null,
       "chg_20d": null,
-      "trend_z": -0.71,
+      "trend_z": -1.05,
       "affects": [
         {
           "sector": "필수소비재",
@@ -367,85 +367,85 @@
   },
   "sector_signals": {
     "에너지": {
-      "signal": -4.64,
+      "signal": -4.34,
       "label": "숏 우위",
       "drivers": [
         {
           "name": "가솔린 크랙스프레드",
-          "trend_z": -1.44,
+          "trend_z": -1.31,
           "updown": "↓",
           "effect": 2.0,
-          "contrib": -2.88,
+          "contrib": -2.62,
           "side": "숏"
         },
         {
           "name": "디젤 크랙스프레드",
-          "trend_z": -2.23,
+          "trend_z": -2.25,
           "updown": "↓",
           "effect": 1.0,
-          "contrib": -2.23,
+          "contrib": -2.25,
           "side": "숏"
         },
         {
           "name": "브렌트유",
-          "trend_z": -1.56,
+          "trend_z": -1.78,
           "updown": "↓",
           "effect": -0.3,
-          "contrib": 0.47,
+          "contrib": 0.53,
           "side": "롱"
         }
       ]
     },
     "소재": {
-      "signal": -2.44,
+      "signal": -1.9,
       "label": "숏 우위",
       "drivers": [
         {
-          "name": "철강(SLX ETF)",
-          "trend_z": -1.5,
+          "name": "구리(경기)",
+          "trend_z": -1.87,
           "updown": "↓",
-          "effect": 1.0,
-          "contrib": -1.5,
+          "effect": 0.7,
+          "contrib": -1.31,
           "side": "숏"
         },
         {
-          "name": "구리(경기)",
-          "trend_z": -2.05,
+          "name": "철강(SLX ETF)",
+          "trend_z": -1.29,
           "updown": "↓",
-          "effect": 0.7,
-          "contrib": -1.43,
+          "effect": 1.0,
+          "contrib": -1.29,
           "side": "숏"
         },
         {
           "name": "브렌트유",
-          "trend_z": -1.56,
+          "trend_z": -1.78,
           "updown": "↓",
           "effect": -0.7,
-          "contrib": 1.09,
+          "contrib": 1.25,
           "side": "롱"
         },
         {
-          "name": "리튬(LIT ETF)",
-          "trend_z": -1.54,
-          "updown": "↓",
-          "effect": 0.4,
-          "contrib": -0.62,
+          "name": "천연가스",
+          "trend_z": 1.85,
+          "updown": "↑",
+          "effect": -0.3,
+          "contrib": -0.56,
           "side": "숏"
         },
         {
-          "name": "천연가스",
-          "trend_z": 1.81,
-          "updown": "↑",
-          "effect": -0.3,
+          "name": "리튬(LIT ETF)",
+          "trend_z": -1.35,
+          "updown": "↓",
+          "effect": 0.4,
           "contrib": -0.54,
           "side": "숏"
         },
         {
           "name": "철광석",
-          "trend_z": -0.8,
+          "trend_z": -0.77,
           "updown": "↓",
           "effect": -0.5,
-          "contrib": 0.4,
+          "contrib": 0.39,
           "side": "롱"
         },
         {
@@ -459,127 +459,127 @@
       ]
     },
     "필수소비재": {
-      "signal": 1.53,
+      "signal": 2.11,
       "label": "롱 우위",
       "drivers": [
         {
           "name": "곡물 원가바스켓",
-          "trend_z": -0.71,
+          "trend_z": -1.05,
           "updown": "↓",
           "effect": -1.5,
-          "contrib": 1.06,
+          "contrib": 1.58,
           "side": "롱"
         },
         {
           "name": "브렌트유",
-          "trend_z": -1.56,
+          "trend_z": -1.78,
           "updown": "↓",
           "effect": -0.3,
-          "contrib": 0.47,
+          "contrib": 0.53,
           "side": "롱"
         }
       ]
     },
     "유틸리티": {
-      "signal": -0.91,
+      "signal": -0.93,
       "label": "숏 우위",
       "drivers": [
         {
           "name": "천연가스",
-          "trend_z": 1.81,
+          "trend_z": 1.85,
           "updown": "↑",
           "effect": -0.5,
-          "contrib": -0.91,
+          "contrib": -0.93,
           "side": "숏"
         }
       ]
     },
     "산업재": {
-      "signal": -0.89,
+      "signal": -1.68,
       "label": "숏 우위",
       "drivers": [
         {
+          "name": "원/달러",
+          "trend_z": -1.22,
+          "updown": "↓",
+          "effect": 1.0,
+          "contrib": -1.22,
+          "side": "숏"
+        },
+        {
           "name": "건화물 운임(BDRY)",
-          "trend_z": -0.71,
+          "trend_z": -0.56,
           "updown": "↓",
           "effect": 1.2,
-          "contrib": -0.85,
+          "contrib": -0.67,
           "side": "숏"
         },
         {
           "name": "구리(경기)",
-          "trend_z": -2.05,
+          "trend_z": -1.87,
           "updown": "↓",
           "effect": 0.3,
-          "contrib": -0.61,
+          "contrib": -0.56,
           "side": "숏"
         },
         {
           "name": "철강(SLX ETF)",
-          "trend_z": -1.5,
+          "trend_z": -1.29,
           "updown": "↓",
           "effect": -0.4,
-          "contrib": 0.6,
+          "contrib": 0.52,
           "side": "롱"
         },
         {
-          "name": "원/달러",
-          "trend_z": -0.27,
-          "updown": "↓",
-          "effect": 1.0,
-          "contrib": -0.27,
-          "side": "숏"
-        },
-        {
           "name": "탱커 운임(BWET)",
-          "trend_z": 0.41,
+          "trend_z": 0.43,
           "updown": "↑",
           "effect": 0.6,
-          "contrib": 0.25,
+          "contrib": 0.26,
           "side": "롱"
         }
       ]
     },
     "자유소비재": {
-      "signal": -0.44,
-      "label": "중립",
+      "signal": -1.77,
+      "label": "숏 우위",
       "drivers": [
         {
           "name": "원/엔(100엔)",
-          "trend_z": -0.87,
+          "trend_z": -1.54,
           "updown": "↓",
           "effect": 0.8,
-          "contrib": -0.7,
+          "contrib": -1.23,
+          "side": "숏"
+        },
+        {
+          "name": "원/달러",
+          "trend_z": -1.22,
+          "updown": "↓",
+          "effect": 0.8,
+          "contrib": -0.98,
           "side": "숏"
         },
         {
           "name": "알루미늄",
-          "trend_z": -2.38,
+          "trend_z": -2.19,
           "updown": "↓",
           "effect": -0.2,
-          "contrib": 0.48,
+          "contrib": 0.44,
           "side": "롱"
-        },
-        {
-          "name": "원/달러",
-          "trend_z": -0.27,
-          "updown": "↓",
-          "effect": 0.8,
-          "contrib": -0.22,
-          "side": "숏"
         }
       ]
     },
     "정보기술": {
-      "signal": -2.68,
+      "signal": -2.56,
       "label": "숏 우위",
       "drivers": [
         {
           "name": "반도체(SOX 지수)",
-          "trend_z": -1.61,
+          "trend_z": -1.36,
           "updown": "↓",
           "effect": 2.0,
-          "contrib": -3.22,
+          "contrib": -2.72,
           "side": "숏"
         },
         {
@@ -592,11 +592,11 @@
         },
         {
           "name": "원/달러",
-          "trend_z": -0.27,
+          "trend_z": -1.22,
           "updown": "↓",
           "effect": 0.4,
-          "contrib": -0.11,
-          "side": "중립"
+          "contrib": -0.49,
+          "side": "숏"
         }
       ]
     }
