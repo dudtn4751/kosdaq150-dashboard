@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-05 11:29",
+  "updated": "2026-12-06 10:42",
   "date": "2026-12-04",
   "count": 1334,
   "tp_up_count": 0,
-  "tp_down_count": 1,
+  "tp_down_count": 0,
   "reports": [
     {
       "date": "2026-12-04",
@@ -16,9 +16,9 @@
       "analyst": "정이수, 민지윤",
       "report_id": "654760",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654760",
-      "tp_prev": 320000,
-      "tp_change_pct": -12.5,
-      "direction": "down"
+      "tp_prev": 280000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-04",
@@ -6847,6 +6847,21 @@
     },
     {
       "date": "2026-11-03",
+      "code": "068270",
+      "name": "셀트리온",
+      "title": "셀트리온(068270) 신규 시밀러 견인 성장 확인",
+      "tp": 320000,
+      "opinion": "Buy",
+      "broker": "유안타증권",
+      "analyst": "하현수",
+      "report_id": "653700",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653700",
+      "tp_prev": 320000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-03",
       "code": "010950",
       "name": "Oil",
       "title": "S-Oil(010950) 피크아웃이 아니라 높아진 기본 체력을 보자",
@@ -7084,21 +7099,6 @@
       "tp_prev": 75000,
       "tp_change_pct": -10.7,
       "direction": "down"
-    },
-    {
-      "date": "2026-11-03",
-      "code": "068270",
-      "name": "셀트리온",
-      "title": "셀트리온(068270) 신규 시밀러 견인 성장 확인",
-      "tp": 320000,
-      "opinion": "Buy",
-      "broker": "유안타증권",
-      "analyst": "하현수",
-      "report_id": "653700",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653700",
-      "tp_prev": 320000,
-      "tp_change_pct": null,
-      "direction": "flat"
     },
     {
       "date": "2026-11-03",
@@ -8752,6 +8752,21 @@
     },
     {
       "date": "2026-10-28",
+      "code": "068270",
+      "name": "셀트리온",
+      "title": "셀트리온(068270) 신제품이 이끄는 성장의 가속화",
+      "tp": 310000,
+      "opinion": "Buy",
+      "broker": "상상인증권",
+      "analyst": "이달미",
+      "report_id": "653401",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653401",
+      "tp_prev": 280000,
+      "tp_change_pct": 10.7,
+      "direction": "up"
+    },
+    {
+      "date": "2026-10-28",
       "code": "128940",
       "name": "한미약품",
       "title": "한미약품(128940) 북경한미의 부담, 비만 신약의 진전",
@@ -8823,21 +8838,6 @@
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653375",
       "tp_prev": 80000,
       "tp_change_pct": 25.0,
-      "direction": "up"
-    },
-    {
-      "date": "2026-10-28",
-      "code": "068270",
-      "name": "셀트리온",
-      "title": "셀트리온(068270) 신제품이 이끄는 성장의 가속화",
-      "tp": 310000,
-      "opinion": "Buy",
-      "broker": "상상인증권",
-      "analyst": "이달미",
-      "report_id": "653401",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653401",
-      "tp_prev": 280000,
-      "tp_change_pct": 10.7,
       "direction": "up"
     },
     {
@@ -16048,6 +16048,18 @@
     },
     {
       "date": "2026-07-14",
+      "code": "127120",
+      "name": "제이에스링크",
+      "title": "NDR 후기 : 높아지는 중희토류 가치",
+      "tp": null,
+      "opinion": "",
+      "broker": "SK증권",
+      "analyst": "나민식",
+      "report_id": "1112861",
+      "source": "fnguide"
+    },
+    {
+      "date": "2026-07-14",
       "code": "039130",
       "name": "하나투어",
       "title": "비우호적인 영업 환경",
@@ -16347,18 +16359,6 @@
       "broker": "신한투자증권",
       "analyst": "강석오",
       "report_id": "1112884",
-      "source": "fnguide"
-    },
-    {
-      "date": "2026-07-14",
-      "code": "127120",
-      "name": "제이에스링크",
-      "title": "NDR 후기 : 높아지는 중희토류 가치",
-      "tp": null,
-      "opinion": "",
-      "broker": "SK증권",
-      "analyst": "나민식",
-      "report_id": "1112861",
       "source": "fnguide"
     },
     {

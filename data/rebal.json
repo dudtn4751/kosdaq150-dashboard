@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05 11:45",
-  "date": "2026-12-05",
+  "updated": "2026-12-06 10:57",
+  "date": "2026-12-06",
   "next_regular_change": "2026-12-10",
   "indices": [
     {
@@ -588,7 +588,7 @@
     ]
   },
   "risk": {
-    "checked_at": "2026-12-05 11:45",
+    "checked_at": "2026-12-06 10:57",
     "risk_count": 1,
     "risk_stocks": [
       {
