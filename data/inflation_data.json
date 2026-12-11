@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "source": "FRED (fred.stlouisfed.org)",
   "data": [
-    {
-      "date": "2024-11",
-      "CPI_YoY": 2.72,
-      "Core_CPI_YoY": 3.29,
-      "PCE_YoY": 2.49,
-      "Core_PCE_YoY": 2.87,
-      "PPI_YoY": 2.89,
-      "Core_PPI_YoY": 3.37,
-      "CPI_release": "2024-12-12",
-      "PCE_release": "2024-12-27",
-      "PPI_release": "2024-12-13"
-    },
     {
       "date": "2024-12",
       "CPI_YoY": 2.87,
@@ -289,6 +277,18 @@
       "CPI_release": "2026-11-12",
       "PCE_release": "2026-11-27",
       "PPI_release": "2026-11-13"
+    },
+    {
+      "date": "2026-11",
+      "CPI_YoY": 3.73,
+      "Core_CPI_YoY": 2.93,
+      "PCE_YoY": null,
+      "Core_PCE_YoY": null,
+      "PPI_YoY": null,
+      "Core_PPI_YoY": null,
+      "CPI_release": "2026-12-12",
+      "PCE_release": "2026-12-27",
+      "PPI_release": "2026-12-13"
     }
   ]
 }
