@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-11 19:00",
+  "updated": "2026-12-12 19:27",
   "date": "2026-12-11",
   "count": 1347,
-  "tp_up_count": 1,
-  "tp_down_count": 6,
+  "tp_up_count": 0,
+  "tp_down_count": 0,
   "reports": [
     {
       "date": "2026-12-11",
@@ -16,9 +16,9 @@
       "analyst": "김성래",
       "report_id": "654897",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654897",
-      "tp_prev": 580000,
-      "tp_change_pct": -34.1,
-      "direction": "down"
+      "tp_prev": 382000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-11",
@@ -31,9 +31,9 @@
       "analyst": "홍가혜,성하원",
       "report_id": "654886",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654886",
-      "tp_prev": 630000,
-      "tp_change_pct": 4.8,
-      "direction": "up"
+      "tp_prev": 660000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-11",
@@ -46,9 +46,9 @@
       "analyst": "홍가혜,성하원",
       "report_id": "654889",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654889",
-      "tp_prev": 150000,
-      "tp_change_pct": -13.3,
-      "direction": "down"
+      "tp_prev": 130000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-11",
@@ -61,9 +61,9 @@
       "analyst": "홍가혜,상하원",
       "report_id": "654890",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654890",
-      "tp_prev": 210000,
-      "tp_change_pct": -9.5,
-      "direction": "down"
+      "tp_prev": 190000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-11",
@@ -76,9 +76,9 @@
       "analyst": "홍가혜,성하원",
       "report_id": "654891",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654891",
-      "tp_prev": 70000,
-      "tp_change_pct": -14.3,
-      "direction": "down"
+      "tp_prev": 60000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-11",
@@ -91,9 +91,9 @@
       "analyst": "홍가헤,성하원",
       "report_id": "654887",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654887",
-      "tp_prev": 120000,
-      "tp_change_pct": -8.3,
-      "direction": "down"
+      "tp_prev": 110000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-11",
@@ -106,9 +106,9 @@
       "analyst": "홍가혜,성하원",
       "report_id": "654888",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654888",
-      "tp_prev": 210000,
-      "tp_change_pct": -33.3,
-      "direction": "down"
+      "tp_prev": 140000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-10",
@@ -121,9 +121,9 @@
       "analyst": "이상수",
       "report_id": "654875",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654875",
-      "tp_prev": 350000,
-      "tp_change_pct": 7.1,
-      "direction": "up"
+      "tp_prev": 375000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-10",
@@ -136,9 +136,9 @@
       "analyst": "이상수",
       "report_id": "654873",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654873",
-      "tp_prev": 160000,
-      "tp_change_pct": 6.2,
-      "direction": "up"
+      "tp_prev": 170000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-10",
@@ -151,9 +151,9 @@
       "analyst": "이상수",
       "report_id": "654872",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654872",
-      "tp_prev": null,
+      "tp_prev": 85000,
       "tp_change_pct": null,
-      "direction": "new"
+      "direction": "flat"
     },
     {
       "date": "2026-12-10",
@@ -241,9 +241,9 @@
       "analyst": "김소혜",
       "report_id": "654837",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654837",
-      "tp_prev": 91000,
-      "tp_change_pct": 20.9,
-      "direction": "up"
+      "tp_prev": 110000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-09",
@@ -271,9 +271,9 @@
       "analyst": "김운호",
       "report_id": "654845",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654845",
-      "tp_prev": null,
+      "tp_prev": 8000,
       "tp_change_pct": null,
-      "direction": "new"
+      "direction": "flat"
     },
     {
       "date": "2026-12-09",
@@ -346,9 +346,9 @@
       "analyst": "손현정, 김고은",
       "report_id": "654815",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654815",
-      "tp_prev": 80000,
-      "tp_change_pct": 40.0,
-      "direction": "up"
+      "tp_prev": 112000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-07",
@@ -361,9 +361,9 @@
       "analyst": "송유림",
       "report_id": "654783",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654783",
-      "tp_prev": 42000,
-      "tp_change_pct": 14.3,
-      "direction": "up"
+      "tp_prev": 48000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-07",
@@ -376,9 +376,9 @@
       "analyst": "이상헌",
       "report_id": "654802",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654802",
-      "tp_prev": 330000,
-      "tp_change_pct": -9.1,
-      "direction": "down"
+      "tp_prev": 300000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-07",
@@ -406,9 +406,9 @@
       "analyst": "백길현, 임석민",
       "report_id": "654788",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654788",
-      "tp_prev": null,
+      "tp_prev": 48000,
       "tp_change_pct": null,
-      "direction": "new"
+      "direction": "flat"
     },
     {
       "date": "2026-12-07",
@@ -997,6 +997,36 @@
     },
     {
       "date": "2026-11-27",
+      "code": "012330",
+      "name": "현대모비스",
+      "title": "현대모비스(012330) 업종 내에서 가장 좋은 이익 모멘텀",
+      "tp": 580000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "리서치센터",
+      "report_id": "654619",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654619",
+      "tp_prev": 580000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-27",
+      "code": "128940",
+      "name": "한미약품",
+      "title": "한미약품(128940) 기술이전으로 증명한 R&D 경쟁력",
+      "tp": 630000,
+      "opinion": "매수",
+      "broker": "SK증권",
+      "analyst": "이선경",
+      "report_id": "654601",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654601",
+      "tp_prev": 630000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-27",
       "code": "064400",
       "name": "LG씨엔에스",
       "title": "LG씨엔에스(064400) 본업의 안정성 + AI의 확장성",
@@ -1022,21 +1052,6 @@
       "report_id": "654599",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654599",
       "tp_prev": 90000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-27",
-      "code": "012330",
-      "name": "현대모비스",
-      "title": "현대모비스(012330) 업종 내에서 가장 좋은 이익 모멘텀",
-      "tp": 580000,
-      "opinion": "Buy",
-      "broker": "iM증권",
-      "analyst": "리서치센터",
-      "report_id": "654619",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654619",
-      "tp_prev": 580000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -1127,21 +1142,6 @@
       "report_id": "654597",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654597",
       "tp_prev": 310000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-27",
-      "code": "128940",
-      "name": "한미약품",
-      "title": "한미약품(128940) 기술이전으로 증명한 R&D 경쟁력",
-      "tp": 630000,
-      "opinion": "매수",
-      "broker": "SK증권",
-      "analyst": "이선경",
-      "report_id": "654601",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654601",
-      "tp_prev": 630000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -1342,21 +1342,6 @@
     },
     {
       "date": "2026-11-25",
-      "code": "111770",
-      "name": "영원무역",
-      "title": "영원무역(111770) 3Q26 Review: 환율이 너무해",
-      "tp": 100000,
-      "opinion": "Buy",
-      "broker": "유진투자증권",
-      "analyst": "이해니",
-      "report_id": "654517",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654517",
-      "tp_prev": 90000,
-      "tp_change_pct": 11.1,
-      "direction": "up"
-    },
-    {
-      "date": "2026-11-25",
       "code": "012330",
       "name": "현대모비스",
       "title": "현대모비스(012330) A/S 안정성에 모듈 개선을 더하다",
@@ -1368,21 +1353,6 @@
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654545",
       "tp_prev": 580000,
       "tp_change_pct": -25.9,
-      "direction": "down"
-    },
-    {
-      "date": "2026-11-25",
-      "code": "005380",
-      "name": "현대차",
-      "title": "현대차(005380) 공급 회복에 신차 사이클이 더해진다",
-      "tp": 370000,
-      "opinion": "매수",
-      "broker": "SK증권",
-      "analyst": "권순우",
-      "report_id": "654543",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654543",
-      "tp_prev": 600000,
-      "tp_change_pct": -38.3,
       "direction": "down"
     },
     {
@@ -1399,6 +1369,66 @@
       "tp_prev": 150000,
       "tp_change_pct": null,
       "direction": "flat"
+    },
+    {
+      "date": "2026-11-25",
+      "code": "006280",
+      "name": "녹십자",
+      "title": "녹십자(006280) 무시할 수 없는 알리글로의 잠재력",
+      "tp": 210000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "리서치센터",
+      "report_id": "654533",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654533",
+      "tp_prev": 210000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-25",
+      "code": "195940",
+      "name": "HK이노엔",
+      "title": "HK이노엔(195940) 시점이 임박한 글로벌 이벤트 주목",
+      "tp": 70000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "리서치센터",
+      "report_id": "654532",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654532",
+      "tp_prev": 70000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-25",
+      "code": "111770",
+      "name": "영원무역",
+      "title": "영원무역(111770) 3Q26 Review: 환율이 너무해",
+      "tp": 100000,
+      "opinion": "Buy",
+      "broker": "유진투자증권",
+      "analyst": "이해니",
+      "report_id": "654517",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654517",
+      "tp_prev": 90000,
+      "tp_change_pct": 11.1,
+      "direction": "up"
+    },
+    {
+      "date": "2026-11-25",
+      "code": "005380",
+      "name": "현대차",
+      "title": "현대차(005380) 공급 회복에 신차 사이클이 더해진다",
+      "tp": 370000,
+      "opinion": "매수",
+      "broker": "SK증권",
+      "analyst": "권순우",
+      "report_id": "654543",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654543",
+      "tp_prev": 600000,
+      "tp_change_pct": -38.3,
+      "direction": "down"
     },
     {
       "date": "2026-11-25",
@@ -1442,36 +1472,6 @@
       "report_id": "654544",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654544",
       "tp_prev": 120000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-25",
-      "code": "006280",
-      "name": "녹십자",
-      "title": "녹십자(006280) 무시할 수 없는 알리글로의 잠재력",
-      "tp": 210000,
-      "opinion": "Buy",
-      "broker": "iM증권",
-      "analyst": "리서치센터",
-      "report_id": "654533",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654533",
-      "tp_prev": 210000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-25",
-      "code": "195940",
-      "name": "HK이노엔",
-      "title": "HK이노엔(195940) 시점이 임박한 글로벌 이벤트 주목",
-      "tp": 70000,
-      "opinion": "Buy",
-      "broker": "iM증권",
-      "analyst": "리서치센터",
-      "report_id": "654532",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654532",
-      "tp_prev": 70000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -4657,6 +4657,21 @@
     },
     {
       "date": "2026-11-11",
+      "code": "000100",
+      "name": "유한양행",
+      "title": "유한양행(000100) 기다림은 유한하다",
+      "tp": 120000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "정재원",
+      "report_id": "654062",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654062",
+      "tp_prev": 120000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-11",
       "code": "030200",
       "name": "KT",
       "title": "KT(030200) 본업 정상화와 ktCloud 성장을 기대",
@@ -4817,21 +4832,6 @@
       "report_id": "654025",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654025",
       "tp_prev": 174000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-11",
-      "code": "000100",
-      "name": "유한양행",
-      "title": "유한양행(000100) 기다림은 유한하다",
-      "tp": 120000,
-      "opinion": "Buy",
-      "broker": "iM증권",
-      "analyst": "정재원",
-      "report_id": "654062",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654062",
-      "tp_prev": 120000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -6007,6 +6007,21 @@
     },
     {
       "date": "2026-11-06",
+      "code": "326030",
+      "name": "SK바이오팜",
+      "title": "SK바이오팜(326030) 달러는 내려도 처방은 오른다",
+      "tp": 145000,
+      "opinion": "매수",
+      "broker": "IBK투자증권",
+      "analyst": "정이수, 민지윤",
+      "report_id": "653864",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653864",
+      "tp_prev": 130000,
+      "tp_change_pct": 11.5,
+      "direction": "up"
+    },
+    {
+      "date": "2026-11-06",
       "code": "018880",
       "name": "한온시스템",
       "title": "한온시스템(018880) 3Q26 Review: 신사업 가시화로 성장 동력 점화",
@@ -6079,21 +6094,6 @@
       "tp_prev": 32000,
       "tp_change_pct": null,
       "direction": "flat"
-    },
-    {
-      "date": "2026-11-06",
-      "code": "326030",
-      "name": "SK바이오팜",
-      "title": "SK바이오팜(326030) 달러는 내려도 처방은 오른다",
-      "tp": 145000,
-      "opinion": "매수",
-      "broker": "IBK투자증권",
-      "analyst": "정이수, 민지윤",
-      "report_id": "653864",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653864",
-      "tp_prev": 130000,
-      "tp_change_pct": 11.5,
-      "direction": "up"
     },
     {
       "date": "2026-11-06",
@@ -7627,6 +7627,21 @@
     },
     {
       "date": "2026-11-02",
+      "code": "128940",
+      "name": "한미약품",
+      "title": "한미약품(128940) 또 해냈다, 올해 벌써 세 번째!",
+      "tp": 630000,
+      "opinion": "매수",
+      "broker": "IBK투자증권",
+      "analyst": "정이수, 민지윤",
+      "report_id": "653651",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653651",
+      "tp_prev": 630000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-02",
       "code": "006360",
       "name": "GS건설",
       "title": "GS건설(006360) 본업 정상화 진입, 동해 데이터센터 수주 기대",
@@ -7682,21 +7697,6 @@
       "report_id": "653625",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653625",
       "tp_prev": 178000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-02",
-      "code": "128940",
-      "name": "한미약품",
-      "title": "한미약품(128940) 또 해냈다, 올해 벌써 세 번째!",
-      "tp": 630000,
-      "opinion": "매수",
-      "broker": "IBK투자증권",
-      "analyst": "정이수, 민지윤",
-      "report_id": "653651",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653651",
-      "tp_prev": 630000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -8767,6 +8767,21 @@
     },
     {
       "date": "2026-10-29",
+      "code": "000100",
+      "name": "유한양행",
+      "title": "유한양행(000100) 로열티 눈높이 조정, 유한화학 성장에 주목",
+      "tp": 110000,
+      "opinion": "Buy",
+      "broker": "메리츠증권",
+      "analyst": "김준영,김현비",
+      "report_id": "653421",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653421",
+      "tp_prev": 110000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-10-29",
       "code": "329180",
       "name": "HD현대중공업",
       "title": "HD현대중공업(329180) 하방보다 상방을 볼 시점",
@@ -8807,21 +8822,6 @@
       "report_id": "653409",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653409",
       "tp_prev": 26000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-10-29",
-      "code": "000100",
-      "name": "유한양행",
-      "title": "유한양행(000100) 로열티 눈높이 조정, 유한화학 성장에 주목",
-      "tp": 110000,
-      "opinion": "Buy",
-      "broker": "메리츠증권",
-      "analyst": "김준영,김현비",
-      "report_id": "653421",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653421",
-      "tp_prev": 110000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -13822,6 +13822,21 @@
     },
     {
       "date": "2026-07-31",
+      "code": "069620",
+      "name": "대웅제약",
+      "title": "대웅제약(069620) 2Q26 Re: 나보타 수출증가, 컨센 상회",
+      "tp": 210000,
+      "opinion": "매수",
+      "broker": "SK증권",
+      "analyst": "이선경",
+      "report_id": "651312",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651312",
+      "tp_prev": 180000,
+      "tp_change_pct": 16.7,
+      "direction": "up"
+    },
+    {
+      "date": "2026-07-31",
       "code": "439260",
       "name": "대한조선",
       "title": "대한조선(439260) 2Q26P Review: 2029년까지 일감 확보 완료",
@@ -13894,21 +13909,6 @@
       "tp_prev": 80000,
       "tp_change_pct": null,
       "direction": "flat"
-    },
-    {
-      "date": "2026-07-31",
-      "code": "069620",
-      "name": "대웅제약",
-      "title": "대웅제약(069620) 2Q26 Re: 나보타 수출증가, 컨센 상회",
-      "tp": 210000,
-      "opinion": "매수",
-      "broker": "SK증권",
-      "analyst": "이선경",
-      "report_id": "651312",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651312",
-      "tp_prev": 180000,
-      "tp_change_pct": 16.7,
-      "direction": "up"
     },
     {
       "date": "2026-07-31",
