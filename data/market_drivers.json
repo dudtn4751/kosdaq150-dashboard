@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 19:32",
-  "date": "2026-12-12",
+  "updated": "2026-12-13 17:41",
+  "date": "2026-12-13",
   "drivers": {
     "brent": {
       "name": "브렌트유",
@@ -155,20 +155,20 @@
       "name": "밀",
       "unit": "c/bu",
       "source": "yfinance",
-      "last": 534.75,
-      "chg_5d": -4.1,
-      "chg_20d": -8.5,
-      "trend_z": -1.58,
+      "last": 560.25,
+      "chg_5d": 0.5,
+      "chg_20d": -4.1,
+      "trend_z": -1.14,
       "affects": []
     },
     "corn": {
       "name": "옥수수",
       "unit": "c/bu",
       "source": "yfinance",
-      "last": 427.25,
-      "chg_5d": -3.9,
-      "chg_20d": -3.4,
-      "trend_z": -1.21,
+      "last": 444.0,
+      "chg_5d": -0.1,
+      "chg_20d": 0.3,
+      "trend_z": -0.71,
       "affects": []
     },
     "sugar": {
@@ -353,10 +353,10 @@
       "name": "곡물 원가바스켓",
       "unit": "z",
       "source": "derived",
-      "last": -0.93,
+      "last": -0.74,
       "chg_5d": null,
       "chg_20d": null,
-      "trend_z": -1.18,
+      "trend_z": -0.94,
       "affects": [
         {
           "sector": "필수소비재",
@@ -459,15 +459,15 @@
       ]
     },
     "필수소비재": {
-      "signal": 2.35,
+      "signal": 1.99,
       "label": "롱 우위",
       "drivers": [
         {
           "name": "곡물 원가바스켓",
-          "trend_z": -1.18,
+          "trend_z": -0.94,
           "updown": "↓",
           "effect": -1.5,
-          "contrib": 1.77,
+          "contrib": 1.41,
           "side": "롱"
         },
         {
