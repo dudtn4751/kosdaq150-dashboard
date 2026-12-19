@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19 08:25",
+  "updated": "2026-12-20 07:50",
   "date": "2026-12-18",
   "count": 1358,
-  "tp_up_count": 3,
-  "tp_down_count": 4,
+  "tp_up_count": 0,
+  "tp_down_count": 0,
   "reports": [
     {
       "date": "2026-12-18",
@@ -46,9 +46,9 @@
       "analyst": "김태현, 고혁진",
       "report_id": "655042",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655042",
-      "tp_prev": 112000,
-      "tp_change_pct": -4.5,
-      "direction": "down"
+      "tp_prev": 107000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-18",
@@ -61,9 +61,9 @@
       "analyst": "김도엽",
       "report_id": "655030",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655030",
-      "tp_prev": 84000,
-      "tp_change_pct": 1.2,
-      "direction": "up"
+      "tp_prev": 85000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-18",
@@ -76,9 +76,9 @@
       "analyst": "김운호",
       "report_id": "655041",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655041",
-      "tp_prev": 1500000,
-      "tp_change_pct": 26.7,
-      "direction": "up"
+      "tp_prev": 1900000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-18",
@@ -106,9 +106,9 @@
       "analyst": "김도엽",
       "report_id": "655029",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655029",
-      "tp_prev": 470000,
-      "tp_change_pct": -6.4,
-      "direction": "down"
+      "tp_prev": 440000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-18",
@@ -121,9 +121,9 @@
       "analyst": "김도엽",
       "report_id": "655031",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655031",
-      "tp_prev": 152000,
-      "tp_change_pct": -15.8,
-      "direction": "down"
+      "tp_prev": 128000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-18",
@@ -136,9 +136,9 @@
       "analyst": "김도엽",
       "report_id": "655033",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655033",
-      "tp_prev": 80000,
-      "tp_change_pct": 7.5,
-      "direction": "up"
+      "tp_prev": 86000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-18",
@@ -151,9 +151,9 @@
       "analyst": "김도엽",
       "report_id": "655032",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655032",
-      "tp_prev": 340000,
-      "tp_change_pct": -89.4,
-      "direction": "down"
+      "tp_prev": 36000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-18",
@@ -1987,6 +1987,36 @@
     },
     {
       "date": "2026-11-24",
+      "code": "017670",
+      "name": "SK텔레콤",
+      "title": "SK텔레콤(017670) AIDC 테넌트 가시화가 본격화될 2027년",
+      "tp": 112000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "리서치센터",
+      "report_id": "654501",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654501",
+      "tp_prev": 112000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-24",
+      "code": "028050",
+      "name": "삼성E&A",
+      "title": "삼성E&A(028050) 불확실성의 시대, 가장 확실한 성장 스토리",
+      "tp": 84000,
+      "opinion": "Buy",
+      "broker": "대신증권",
+      "analyst": "이혜진",
+      "report_id": "654486",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654486",
+      "tp_prev": 84000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-24",
       "code": "030200",
       "name": "KT",
       "title": "KT(030200) 27년, 본업 회복 및 KT Cloud 성장 기대",
@@ -2042,21 +2072,6 @@
       "report_id": "654487",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654487",
       "tp_prev": 49000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-24",
-      "code": "017670",
-      "name": "SK텔레콤",
-      "title": "SK텔레콤(017670) AIDC 테넌트 가시화가 본격화될 2027년",
-      "tp": 112000,
-      "opinion": "Buy",
-      "broker": "iM증권",
-      "analyst": "리서치센터",
-      "report_id": "654501",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654501",
-      "tp_prev": 112000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -2132,21 +2147,6 @@
       "report_id": "654509",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654509",
       "tp_prev": 10000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-24",
-      "code": "028050",
-      "name": "삼성E&A",
-      "title": "삼성E&A(028050) 불확실성의 시대, 가장 확실한 성장 스토리",
-      "tp": 84000,
-      "opinion": "Buy",
-      "broker": "대신증권",
-      "analyst": "이혜진",
-      "report_id": "654486",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654486",
-      "tp_prev": 84000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -2617,21 +2617,6 @@
     },
     {
       "date": "2026-11-19",
-      "code": "007810",
-      "name": "코리아써키트",
-      "title": "코리아써키트(007810) 이제 오르막길에 장애물은 없다",
-      "tp": 110000,
-      "opinion": "Buy",
-      "broker": "메리츠증권",
-      "analyst": "양승수",
-      "report_id": "654366",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654366",
-      "tp_prev": 110000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-19",
       "code": "009150",
       "name": "삼성전기",
       "title": "삼성전기(009150) 마진 피크는 아직 멀었음",
@@ -2642,6 +2627,21 @@
       "report_id": "654379",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654379",
       "tp_prev": 1500000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-19",
+      "code": "007810",
+      "name": "코리아써키트",
+      "title": "코리아써키트(007810) 이제 오르막길에 장애물은 없다",
+      "tp": 110000,
+      "opinion": "Buy",
+      "broker": "메리츠증권",
+      "analyst": "양승수",
+      "report_id": "654366",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654366",
+      "tp_prev": 110000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -2731,6 +2731,21 @@
       "analyst": "이나연,권지승",
       "report_id": "654371",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654371",
+      "tp_prev": null,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-18",
+      "code": "419530",
+      "name": "SAMG엔터",
+      "title": "SAMG엔터(419530) 올해의 투자들 내년에 하나씩 보여줄게",
+      "tp": 0,
+      "opinion": "Buy",
+      "broker": "유진투자증권",
+      "analyst": "이현지,고수영",
+      "report_id": "654341",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654341",
       "tp_prev": null,
       "tp_change_pct": null,
       "direction": "flat"
@@ -2836,21 +2851,6 @@
       "analyst": "김승준,이금민",
       "report_id": "654362",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654362",
-      "tp_prev": null,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-18",
-      "code": "419530",
-      "name": "SAMG엔터",
-      "title": "SAMG엔터(419530) 올해의 투자들 내년에 하나씩 보여줄게",
-      "tp": 0,
-      "opinion": "Buy",
-      "broker": "유진투자증권",
-      "analyst": "이현지,고수영",
-      "report_id": "654341",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654341",
       "tp_prev": null,
       "tp_change_pct": null,
       "direction": "flat"
@@ -4627,6 +4627,21 @@
     },
     {
       "date": "2026-11-12",
+      "code": "009150",
+      "name": "삼성전기",
+      "title": "삼성전기(009150) NDR 후기: 자신감 넘치는 수요 전망",
+      "tp": 1900000,
+      "opinion": "매수",
+      "broker": "IBK투자증권",
+      "analyst": "김운호",
+      "report_id": "654125",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654125",
+      "tp_prev": 1900000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-12",
       "code": "138040",
       "name": "메리츠금융지주",
       "title": "메리츠금융지주(138040) 소외되었던 26년보다 27년이 기대되는 회사",
@@ -4712,21 +4727,6 @@
       "report_id": "654111",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654111",
       "tp_prev": 643000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-12",
-      "code": "009150",
-      "name": "삼성전기",
-      "title": "삼성전기(009150) NDR 후기: 자신감 넘치는 수요 전망",
-      "tp": 1900000,
-      "opinion": "매수",
-      "broker": "IBK투자증권",
-      "analyst": "김운호",
-      "report_id": "654125",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654125",
-      "tp_prev": 1900000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -6937,6 +6937,21 @@
     },
     {
       "date": "2026-11-05",
+      "code": "017670",
+      "name": "SK텔레콤",
+      "title": "SK텔레콤(017670) SK하이퍼 CAPEX가 보내는 신호",
+      "tp": 135700,
+      "opinion": "Buy",
+      "broker": "유진투자증권",
+      "analyst": "이찬영",
+      "report_id": "653757",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653757",
+      "tp_prev": 118000,
+      "tp_change_pct": 15.0,
+      "direction": "up"
+    },
+    {
+      "date": "2026-11-05",
       "code": "121600",
       "name": "나노신소재",
       "title": "나노신소재(121600) TCO와 실버 페이스트까지, 커지는 태양광 기회",
@@ -7023,21 +7038,6 @@
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653772",
       "tp_prev": 110000,
       "tp_change_pct": 9.1,
-      "direction": "up"
-    },
-    {
-      "date": "2026-11-05",
-      "code": "017670",
-      "name": "SK텔레콤",
-      "title": "SK텔레콤(017670) SK하이퍼 CAPEX가 보내는 신호",
-      "tp": 135700,
-      "opinion": "Buy",
-      "broker": "유진투자증권",
-      "analyst": "이찬영",
-      "report_id": "653757",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653757",
-      "tp_prev": 118000,
-      "tp_change_pct": 15.0,
       "direction": "up"
     },
     {
@@ -8017,6 +8017,51 @@
     },
     {
       "date": "2026-11-02",
+      "code": "028260",
+      "name": "삼성물산",
+      "title": "삼성물산(028260) 반도체 낙수효과로 배당확대 및 원전밸류 상승 본격화",
+      "tp": 470000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "이상헌",
+      "report_id": "653642",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653642",
+      "tp_prev": 470000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-02",
+      "code": "000720",
+      "name": "현대건설",
+      "title": "현대건설(000720) 3Q26 Review: 이익 개선 속 현금 회수 시점에 주목",
+      "tp": 120000,
+      "opinion": "매수",
+      "broker": "IBK투자증권",
+      "analyst": "조정현",
+      "report_id": "653650",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653650",
+      "tp_prev": 152000,
+      "tp_change_pct": -21.1,
+      "direction": "down"
+    },
+    {
+      "date": "2026-11-02",
+      "code": "000720",
+      "name": "현대건설",
+      "title": "현대건설(000720) 실적은 안정화 예상, 결국 중요한 것은 원전 수주",
+      "tp": 175000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "배세호",
+      "report_id": "653649",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653649",
+      "tp_prev": 120000,
+      "tp_change_pct": 45.8,
+      "direction": "up"
+    },
+    {
+      "date": "2026-11-02",
       "code": "128940",
       "name": "한미약품",
       "title": "한미약품(128940) 또 해냈다, 올해 벌써 세 번째!",
@@ -8422,51 +8467,6 @@
     },
     {
       "date": "2026-11-02",
-      "code": "028260",
-      "name": "삼성물산",
-      "title": "삼성물산(028260) 반도체 낙수효과로 배당확대 및 원전밸류 상승 본격화",
-      "tp": 470000,
-      "opinion": "Buy",
-      "broker": "iM증권",
-      "analyst": "이상헌",
-      "report_id": "653642",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653642",
-      "tp_prev": 470000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-02",
-      "code": "000720",
-      "name": "현대건설",
-      "title": "현대건설(000720) 3Q26 Review: 이익 개선 속 현금 회수 시점에 주목",
-      "tp": 120000,
-      "opinion": "매수",
-      "broker": "IBK투자증권",
-      "analyst": "조정현",
-      "report_id": "653650",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653650",
-      "tp_prev": 152000,
-      "tp_change_pct": -21.1,
-      "direction": "down"
-    },
-    {
-      "date": "2026-11-02",
-      "code": "000720",
-      "name": "현대건설",
-      "title": "현대건설(000720) 실적은 안정화 예상, 결국 중요한 것은 원전 수주",
-      "tp": 175000,
-      "opinion": "Buy",
-      "broker": "iM증권",
-      "analyst": "배세호",
-      "report_id": "653649",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653649",
-      "tp_prev": 120000,
-      "tp_change_pct": 45.8,
-      "direction": "up"
-    },
-    {
-      "date": "2026-11-02",
       "code": "298040",
       "name": "효성중공업",
       "title": "효성중공업(298040) 주가하락에도 펀더멘털은 견고",
@@ -8659,6 +8659,36 @@
       "tp_prev": null,
       "tp_change_pct": null,
       "direction": "flat"
+    },
+    {
+      "date": "2026-10-30",
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "title": "두산에너빌리티(034020) 시장과 산업의 시차. 2026 SMR 첫걸음. 2H27 원전 수 주 확대 본격화",
+      "tp": 85000,
+      "opinion": "Buy",
+      "broker": "대신증권",
+      "analyst": "허민호",
+      "report_id": "653474",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653474",
+      "tp_prev": 109000,
+      "tp_change_pct": -22.0,
+      "direction": "down"
+    },
+    {
+      "date": "2026-10-30",
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "title": "두산에너빌리티(034020) 펀더멘털은 견고, 노이즈로 인한 일시적 주가 하락",
+      "tp": 80000,
+      "opinion": "Buy",
+      "broker": "유진투자증권",
+      "analyst": "황성현",
+      "report_id": "653471",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653471",
+      "tp_prev": 85000,
+      "tp_change_pct": -5.9,
+      "direction": "down"
     },
     {
       "date": "2026-10-30",
@@ -8947,36 +8977,6 @@
     },
     {
       "date": "2026-10-30",
-      "code": "034020",
-      "name": "두산에너빌리티",
-      "title": "두산에너빌리티(034020) 시장과 산업의 시차. 2026 SMR 첫걸음. 2H27 원전 수 주 확대 본격화",
-      "tp": 85000,
-      "opinion": "Buy",
-      "broker": "대신증권",
-      "analyst": "허민호",
-      "report_id": "653474",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653474",
-      "tp_prev": 109000,
-      "tp_change_pct": -22.0,
-      "direction": "down"
-    },
-    {
-      "date": "2026-10-30",
-      "code": "034020",
-      "name": "두산에너빌리티",
-      "title": "두산에너빌리티(034020) 펀더멘털은 견고, 노이즈로 인한 일시적 주가 하락",
-      "tp": 80000,
-      "opinion": "Buy",
-      "broker": "유진투자증권",
-      "analyst": "황성현",
-      "report_id": "653471",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653471",
-      "tp_prev": 85000,
-      "tp_change_pct": -5.9,
-      "direction": "down"
-    },
-    {
-      "date": "2026-10-30",
       "code": "119610",
       "name": "인터로조",
       "title": "인터로조(119610) 다시 성장에 FOCUS",
@@ -9112,6 +9112,21 @@
     },
     {
       "date": "2026-10-29",
+      "code": "028260",
+      "name": "삼성물산",
+      "title": "삼성물산(028260) 실적도 좋고! 가이던스 상향까지 자신감 뿜뿜!",
+      "tp": 510000,
+      "opinion": "Buy",
+      "broker": "유안타증권",
+      "analyst": "김도엽",
+      "report_id": "653417",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653417",
+      "tp_prev": 550000,
+      "tp_change_pct": -7.3,
+      "direction": "down"
+    },
+    {
+      "date": "2026-10-29",
       "code": "066570",
       "name": "LG전자",
       "title": "LG전자(066570) 냉각솔루션, 로보틱스 사업 전개에 주목",
@@ -9229,21 +9244,6 @@
       "tp_prev": 3150000,
       "tp_change_pct": 1.6,
       "direction": "up"
-    },
-    {
-      "date": "2026-10-29",
-      "code": "028260",
-      "name": "삼성물산",
-      "title": "삼성물산(028260) 실적도 좋고! 가이던스 상향까지 자신감 뿜뿜!",
-      "tp": 510000,
-      "opinion": "Buy",
-      "broker": "유안타증권",
-      "analyst": "김도엽",
-      "report_id": "653417",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653417",
-      "tp_prev": 550000,
-      "tp_change_pct": -7.3,
-      "direction": "down"
     },
     {
       "date": "2026-10-29",
@@ -11797,6 +11797,21 @@
     },
     {
       "date": "2026-09-21",
+      "code": "294870",
+      "name": "IPARK현대산업개발",
+      "title": "IPARK현대산업개발(294870) 자체도 좋고 도급도 좋고, 외형 성장만 남았다!",
+      "tp": 340000,
+      "opinion": "Buy",
+      "broker": "유안타증권",
+      "analyst": "김도엽",
+      "report_id": "652475",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652475",
+      "tp_prev": 340000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-09-21",
       "code": "212560",
       "name": "네오오토",
       "title": "네오오토(212560) ICE와 xEV를 넘어 로봇으로 기어 서드",
@@ -11867,21 +11882,6 @@
       "report_id": "652444",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652444",
       "tp_prev": 1000000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-09-21",
-      "code": "294870",
-      "name": "IPARK현대산업개발",
-      "title": "IPARK현대산업개발(294870) 자체도 좋고 도급도 좋고, 외형 성장만 남았다!",
-      "tp": 340000,
-      "opinion": "Buy",
-      "broker": "유안타증권",
-      "analyst": "김도엽",
-      "report_id": "652475",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652475",
-      "tp_prev": 340000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -14257,6 +14257,21 @@
     },
     {
       "date": "2026-07-27",
+      "code": "294870",
+      "name": "IPARK현대산업개발",
+      "title": "IPARK현대산업개발(294870) 꾸준한 걸음",
+      "tp": 28000,
+      "opinion": "Buy",
+      "broker": "LS증권",
+      "analyst": "김세련",
+      "report_id": "651122",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651122",
+      "tp_prev": 30000,
+      "tp_change_pct": -6.7,
+      "direction": "down"
+    },
+    {
+      "date": "2026-07-27",
       "code": "336370",
       "name": "솔루스첨단소재",
       "title": "솔루스첨단소재(336370) 수요 반등보다 중요한 공급의 병목",
@@ -14314,21 +14329,6 @@
       "tp_prev": 76000,
       "tp_change_pct": null,
       "direction": "flat"
-    },
-    {
-      "date": "2026-07-27",
-      "code": "294870",
-      "name": "IPARK현대산업개발",
-      "title": "IPARK현대산업개발(294870) 꾸준한 걸음",
-      "tp": 28000,
-      "opinion": "Buy",
-      "broker": "LS증권",
-      "analyst": "김세련",
-      "report_id": "651122",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651122",
-      "tp_prev": 30000,
-      "tp_change_pct": -6.7,
-      "direction": "down"
     },
     {
       "date": "2026-07-27",
