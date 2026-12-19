@@ -1,11 +1,11 @@
 {
-  "last_check": "2026-12-18 00:11",
+  "last_check": "2026-12-19 00:13",
   "all_pass": false,
   "checks": [
     {
       "name": "코스닥 종목 데이터",
-      "passed": false,
-      "detail": "코스닥 종목 0개 (최소 100개 필요)"
+      "passed": true,
+      "detail": "1838종목"
     },
     {
       "name": "GICS 분류 데이터",
@@ -19,8 +19,8 @@
     },
     {
       "name": "선정 엔진 실행",
-      "passed": false,
-      "detail": "선정 종목 0개 (최소 100개 필요)"
+      "passed": true,
+      "detail": "선정 150, 편입 38, 편출 38"
     },
     {
       "name": "인바운드 데이터 파일",
@@ -30,17 +30,17 @@
     {
       "name": "매크로 캘린더",
       "passed": true,
-      "detail": "갱신일 2026-12-17, 금주 30건, 차주 32건"
+      "detail": "갱신일 2026-12-18, 금주 30건, 차주 32건"
     },
     {
       "name": "매크로/섹터 이슈 신선도",
       "passed": false,
-      "detail": "us_events 갱신 156일 경과 (updated=2026-07-15 07:11) — 자동 갱신 중단 의심"
+      "detail": "us_events 갱신 157일 경과 (updated=2026-07-15 07:11) — 자동 갱신 중단 의심"
     },
     {
       "name": "한국 시장 데이터 신선도",
       "passed": false,
-      "detail": "kr_market 갱신 12일 경과 (updated=2026-12-06 10:31) — 자동 갱신 중단 의심"
+      "detail": "kr_market 갱신 13일 경과 (updated=2026-12-06 10:31) — 자동 갱신 중단 의심"
     }
   ]
 }
