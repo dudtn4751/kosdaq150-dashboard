@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24 08:59",
+  "updated": "2026-12-25 08:58",
   "date": "2026-12-24",
-  "count": 1364,
-  "tp_up_count": 3,
-  "tp_down_count": 2,
+  "count": 1365,
+  "tp_up_count": 0,
+  "tp_down_count": 1,
   "reports": [
     {
       "date": "2026-12-24",
@@ -16,9 +16,9 @@
       "analyst": "박신애,김건우",
       "report_id": "655134",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655134",
-      "tp_prev": 200000,
-      "tp_change_pct": 15.0,
-      "direction": "up"
+      "tp_prev": 230000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-24",
@@ -64,6 +64,36 @@
       "tp_prev": null,
       "tp_change_pct": null,
       "direction": "flat"
+    },
+    {
+      "date": "2026-12-24",
+      "code": "028050",
+      "name": "삼성E&A",
+      "title": "삼성E&A(028050) 가이던스 달성은 무난! 다음은 2027년 수주!",
+      "tp": 85000,
+      "opinion": "Buy",
+      "broker": "유안타증권",
+      "analyst": "김도엽",
+      "report_id": "655147",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655147",
+      "tp_prev": 85000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-24",
+      "code": "000120",
+      "name": "CJ대한통운",
+      "title": "CJ대한통운(000120) CEO Investor Day Key Takeaways",
+      "tp": 90000,
+      "opinion": "Buy",
+      "broker": "LS증권",
+      "analyst": "이재혁",
+      "report_id": "655145",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655145",
+      "tp_prev": 100000,
+      "tp_change_pct": -10.0,
+      "direction": "down"
     },
     {
       "date": "2026-12-23",
@@ -121,9 +151,9 @@
       "analyst": "이승웅, 김고은",
       "report_id": "655123",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655123",
-      "tp_prev": 110000,
-      "tp_change_pct": 14.5,
-      "direction": "up"
+      "tp_prev": 126000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-23",
@@ -136,9 +166,9 @@
       "analyst": "김운호",
       "report_id": "655115",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655115",
-      "tp_prev": 370000,
-      "tp_change_pct": -5.4,
-      "direction": "down"
+      "tp_prev": 350000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-23",
@@ -151,9 +181,9 @@
       "analyst": "조경진",
       "report_id": "655116",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655116",
-      "tp_prev": 310000,
-      "tp_change_pct": -12.9,
-      "direction": "down"
+      "tp_prev": 270000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-22",
@@ -271,9 +301,9 @@
       "analyst": "이상수",
       "report_id": "655054",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655054",
-      "tp_prev": 382000,
-      "tp_change_pct": 51.8,
-      "direction": "up"
+      "tp_prev": 580000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-21",
@@ -302,6 +332,51 @@
       "report_id": "655078",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655078",
       "tp_prev": 200000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-21",
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "title": "두산에너빌리티(034020) Project Star/Power 등 발주 가시화⇒수주 모멘텀 가속화",
+      "tp": 0,
+      "opinion": "nr",
+      "broker": "iM증권",
+      "analyst": "이상헌",
+      "report_id": "655052",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655052",
+      "tp_prev": 86000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-21",
+      "code": "034730",
+      "name": "SK",
+      "title": "SK(034730) 중복상장 우려 해소 및 개정 상법 수혜",
+      "tp": 0,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "이상헌",
+      "report_id": "655053",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655053",
+      "tp_prev": 800000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-21",
+      "code": "083650",
+      "name": "비에이치아이",
+      "title": "비에이치아이(083650) 대미투자 관련 수주 가시성 높아질 듯",
+      "tp": 0,
+      "opinion": "nr",
+      "broker": "iM증권",
+      "analyst": "이상헌",
+      "report_id": "655051",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655051",
+      "tp_prev": 120000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -772,21 +847,6 @@
     },
     {
       "date": "2026-12-11",
-      "code": "195940",
-      "name": "HK이노엔",
-      "title": "HK이노엔(195940) 2027년, K-CAB의 전환점",
-      "tp": 60000,
-      "opinion": "Buy",
-      "broker": "대신증권",
-      "analyst": "홍가혜,성하원",
-      "report_id": "654891",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654891",
-      "tp_prev": 60000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-12-11",
       "code": "012330",
       "name": "현대모비스",
       "title": "현대모비스(012330) 이제는 전동화 회복과 로보틱스 확장이 부각될 시점",
@@ -797,6 +857,21 @@
       "report_id": "654897",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654897",
       "tp_prev": 382000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-11",
+      "code": "195940",
+      "name": "HK이노엔",
+      "title": "HK이노엔(195940) 2027년, K-CAB의 전환점",
+      "tp": 60000,
+      "opinion": "Buy",
+      "broker": "대신증권",
+      "analyst": "홍가혜,성하원",
+      "report_id": "654891",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654891",
+      "tp_prev": 60000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -1522,6 +1597,21 @@
     },
     {
       "date": "2026-11-30",
+      "code": "483650",
+      "name": "달바글로벌",
+      "title": "달바글로벌(483650) 화장품 Corporate Day 후기",
+      "tp": 200000,
+      "opinion": "Buy",
+      "broker": "한화투자증권",
+      "analyst": "한유정",
+      "report_id": "654636",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654636",
+      "tp_prev": 200000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-30",
       "code": "089590",
       "name": "제주항공",
       "title": "제주항공(089590) 재도약의 시간",
@@ -1621,21 +1711,6 @@
       "analyst": "한유정",
       "report_id": "654639",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654639",
-      "tp_prev": 200000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-30",
-      "code": "483650",
-      "name": "달바글로벌",
-      "title": "달바글로벌(483650) 화장품 Corporate Day 후기",
-      "tp": 200000,
-      "opinion": "Buy",
-      "broker": "한화투자증권",
-      "analyst": "한유정",
-      "report_id": "654636",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654636",
       "tp_prev": 200000,
       "tp_change_pct": null,
       "direction": "flat"
@@ -3232,21 +3307,6 @@
     },
     {
       "date": "2026-11-17",
-      "code": "034730",
-      "name": "SK",
-      "title": "SK(034730) 실적 다음은 Capital Allocation",
-      "tp": 880000,
-      "opinion": "Buy",
-      "broker": "대신증권",
-      "analyst": "이경연,이채리",
-      "report_id": "654301",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654301",
-      "tp_prev": 650000,
-      "tp_change_pct": 35.4,
-      "direction": "up"
-    },
-    {
-      "date": "2026-11-17",
       "code": "111770",
       "name": "영원무역",
       "title": "영원무역(111770) 3Q26 Review : 기저와의 싸움",
@@ -4312,6 +4372,36 @@
     },
     {
       "date": "2026-11-13",
+      "code": "003550",
+      "name": "LG",
+      "title": "LG(003550) 3Q26 Review : 나도 AI, 자회사도 AI",
+      "tp": 125000,
+      "opinion": "Buy",
+      "broker": "한화투자증권",
+      "analyst": "이진협",
+      "report_id": "654172",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654172",
+      "tp_prev": 110000,
+      "tp_change_pct": 13.6,
+      "direction": "up"
+    },
+    {
+      "date": "2026-11-13",
+      "code": "003550",
+      "name": "LG",
+      "title": "LG(003550) 안정적 배당과 밸류 매력",
+      "tp": 110000,
+      "opinion": "매수",
+      "broker": "SK증권",
+      "analyst": "최관순",
+      "report_id": "654153",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654153",
+      "tp_prev": 125000,
+      "tp_change_pct": -12.0,
+      "direction": "down"
+    },
+    {
+      "date": "2026-11-13",
       "code": "095340",
       "name": "ISC",
       "title": "ISC(095340) 시의적절한 증설 대응",
@@ -4819,36 +4909,6 @@
       "tp_prev": 294000,
       "tp_change_pct": 25.9,
       "direction": "up"
-    },
-    {
-      "date": "2026-11-13",
-      "code": "003550",
-      "name": "LG",
-      "title": "LG(003550) 3Q26 Review : 나도 AI, 자회사도 AI",
-      "tp": 125000,
-      "opinion": "Buy",
-      "broker": "한화투자증권",
-      "analyst": "이진협",
-      "report_id": "654172",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654172",
-      "tp_prev": 110000,
-      "tp_change_pct": 13.6,
-      "direction": "up"
-    },
-    {
-      "date": "2026-11-13",
-      "code": "003550",
-      "name": "LG",
-      "title": "LG(003550) 안정적 배당과 밸류 매력",
-      "tp": 110000,
-      "opinion": "매수",
-      "broker": "SK증권",
-      "analyst": "최관순",
-      "report_id": "654153",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654153",
-      "tp_prev": 125000,
-      "tp_change_pct": -12.0,
-      "direction": "down"
     },
     {
       "date": "2026-11-13",
@@ -5407,6 +5467,21 @@
     },
     {
       "date": "2026-11-11",
+      "code": "122870",
+      "name": "와이지엔터테인먼트",
+      "title": "와이지엔터테인먼트(122870) 기존 IP에 신인 모멘텀을 더할 때",
+      "tp": 60000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "황지원",
+      "report_id": "654063",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654063",
+      "tp_prev": 63000,
+      "tp_change_pct": -4.8,
+      "direction": "down"
+    },
+    {
+      "date": "2026-11-11",
       "code": "000100",
       "name": "유한양행",
       "title": "유한양행(000100) 기다림은 유한하다",
@@ -5512,21 +5587,6 @@
     },
     {
       "date": "2026-11-11",
-      "code": "000120",
-      "name": "CJ대한통운",
-      "title": "CJ대한통운(000120) 3Q26 Review: 바닥을 딛을 때",
-      "tp": 110000,
-      "opinion": "Buy",
-      "broker": "상상인증권",
-      "analyst": "이서연",
-      "report_id": "654033",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654033",
-      "tp_prev": 100000,
-      "tp_change_pct": 10.0,
-      "direction": "up"
-    },
-    {
-      "date": "2026-11-11",
       "code": "054450",
       "name": "텔레칩스",
       "title": "텔레칩스(054450) 다시 뛰는 차량용 반도체 전문기업",
@@ -5554,21 +5614,6 @@
       "tp_prev": 35000,
       "tp_change_pct": 14.3,
       "direction": "up"
-    },
-    {
-      "date": "2026-11-11",
-      "code": "122870",
-      "name": "와이지엔터테인먼트",
-      "title": "와이지엔터테인먼트(122870) 기존 IP에 신인 모멘텀을 더할 때",
-      "tp": 60000,
-      "opinion": "Buy",
-      "broker": "iM증권",
-      "analyst": "황지원",
-      "report_id": "654063",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654063",
-      "tp_prev": 63000,
-      "tp_change_pct": -4.8,
-      "direction": "down"
     },
     {
       "date": "2026-11-11",
@@ -5842,6 +5887,21 @@
     },
     {
       "date": "2026-11-10",
+      "code": "122870",
+      "name": "와이지엔터테인먼트",
+      "title": "와이지엔터테인먼트(122870) 저연차 수익원 다변화",
+      "tp": 58000,
+      "opinion": "Buy",
+      "broker": "LS증권",
+      "analyst": "박성호",
+      "report_id": "653993",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653993",
+      "tp_prev": 60000,
+      "tp_change_pct": -3.3,
+      "direction": "down"
+    },
+    {
+      "date": "2026-11-10",
       "code": "089590",
       "name": "제주항공",
       "title": "제주항공(089590) NDR 후기: 가장 탄력적인 모델",
@@ -5914,21 +5974,6 @@
       "tp_prev": 90000,
       "tp_change_pct": 22.2,
       "direction": "up"
-    },
-    {
-      "date": "2026-11-10",
-      "code": "122870",
-      "name": "와이지엔터테인먼트",
-      "title": "와이지엔터테인먼트(122870) 저연차 수익원 다변화",
-      "tp": 58000,
-      "opinion": "Buy",
-      "broker": "LS증권",
-      "analyst": "박성호",
-      "report_id": "653993",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653993",
-      "tp_prev": 60000,
-      "tp_change_pct": -3.3,
-      "direction": "down"
     },
     {
       "date": "2026-11-10",
@@ -6199,6 +6244,21 @@
       "tp_prev": 600000,
       "tp_change_pct": 16.7,
       "direction": "up"
+    },
+    {
+      "date": "2026-11-09",
+      "code": "222800",
+      "name": "심텍",
+      "title": "심텍(222800) NDR 후기: 새로운 기판 사이클의 주인공으로 (ft. LTA, SoCAMM, 비메모리)... 심텍(222800) NDR 후기: 새로운 기판 사이클의 주인공으로 (ft. LTA, SoCAMM, 비",
+      "tp": 0,
+      "opinion": "투자의견없음",
+      "broker": "메리츠증권",
+      "analyst": "양승수",
+      "report_id": "653901",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653901",
+      "tp_prev": 200000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-11-09",
@@ -6529,21 +6589,6 @@
       "tp_prev": 324000,
       "tp_change_pct": 14.2,
       "direction": "up"
-    },
-    {
-      "date": "2026-11-09",
-      "code": "222800",
-      "name": "심텍",
-      "title": "심텍(222800) NDR 후기: 새로운 기판 사이클의 주인공으로 (ft. LTA, SoCAMM, 비메모리)... 심텍(222800) NDR 후기: 새로운 기판 사이클의 주인공으로 (ft. LTA, SoCAMM, 비",
-      "tp": 0,
-      "opinion": "투자의견없음",
-      "broker": "메리츠증권",
-      "analyst": "양승수",
-      "report_id": "653901",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653901",
-      "tp_prev": 200000,
-      "tp_change_pct": null,
-      "direction": "flat"
     },
     {
       "date": "2026-11-09",
@@ -7582,6 +7627,66 @@
     },
     {
       "date": "2026-11-04",
+      "code": "005930",
+      "name": "삼성전자",
+      "title": "삼성전자(005930) STRESS TEST",
+      "tp": 370000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "고의영",
+      "report_id": "653749",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653749",
+      "tp_prev": 370000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-04",
+      "code": "051900",
+      "name": "LG생활건강",
+      "title": "LG생활건강(051900) 3Q26 Review: 성장성은 숙제",
+      "tp": 260000,
+      "opinion": "Hold",
+      "broker": "LS증권",
+      "analyst": "오린아",
+      "report_id": "653721",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653721",
+      "tp_prev": 310000,
+      "tp_change_pct": -16.1,
+      "direction": "down"
+    },
+    {
+      "date": "2026-11-04",
+      "code": "051900",
+      "name": "LG생활건강",
+      "title": "LG생활건강(051900) 3Q26P Review: 부족한 성장 모멘텀",
+      "tp": 0,
+      "opinion": "Buy",
+      "broker": "메리츠증권",
+      "analyst": "박신애, 김건우",
+      "report_id": "653713",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653713",
+      "tp_prev": 260000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-04",
+      "code": "222800",
+      "name": "심텍",
+      "title": "심텍(222800) 모든 화살표가 위를 향한다",
+      "tp": 0,
+      "opinion": "투자의견없음",
+      "broker": "메리츠증권",
+      "analyst": "양승수",
+      "report_id": "653715",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653715",
+      "tp_prev": 200000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-04",
       "code": "373220",
       "name": "LG에너지솔루션",
       "title": "LG에너지솔루션(373220) ESS 수주 모멘텀 이어진다",
@@ -7637,21 +7742,6 @@
       "report_id": "653716",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653716",
       "tp_prev": 450000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-04",
-      "code": "222800",
-      "name": "심텍",
-      "title": "심텍(222800) 모든 화살표가 위를 향한다",
-      "tp": 0,
-      "opinion": "투자의견없음",
-      "broker": "메리츠증권",
-      "analyst": "양승수",
-      "report_id": "653715",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653715",
-      "tp_prev": 200000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -7717,21 +7807,6 @@
     },
     {
       "date": "2026-11-04",
-      "code": "005930",
-      "name": "삼성전자",
-      "title": "삼성전자(005930) STRESS TEST",
-      "tp": 370000,
-      "opinion": "Buy",
-      "broker": "iM증권",
-      "analyst": "고의영",
-      "report_id": "653749",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653749",
-      "tp_prev": 370000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-04",
       "code": "000660",
       "name": "SK하이닉스",
       "title": "SK하이닉스(000660) HBM 하나로 시가총액 설명",
@@ -7742,36 +7817,6 @@
       "report_id": "653750",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653750",
       "tp_prev": 2300000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-04",
-      "code": "051900",
-      "name": "LG생활건강",
-      "title": "LG생활건강(051900) 3Q26 Review: 성장성은 숙제",
-      "tp": 260000,
-      "opinion": "Hold",
-      "broker": "LS증권",
-      "analyst": "오린아",
-      "report_id": "653721",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653721",
-      "tp_prev": 310000,
-      "tp_change_pct": -16.1,
-      "direction": "down"
-    },
-    {
-      "date": "2026-11-04",
-      "code": "051900",
-      "name": "LG생활건강",
-      "title": "LG생활건강(051900) 3Q26P Review: 부족한 성장 모멘텀",
-      "tp": 0,
-      "opinion": "Buy",
-      "broker": "메리츠증권",
-      "analyst": "박신애, 김건우",
-      "report_id": "653713",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653713",
-      "tp_prev": 260000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -8842,6 +8887,21 @@
     },
     {
       "date": "2026-10-30",
+      "code": "005930",
+      "name": "삼성전자",
+      "title": "삼성전자(005930) 결국 제자리를 찾아갈 것",
+      "tp": 500000,
+      "opinion": "Buy",
+      "broker": "대신증권",
+      "analyst": "류형근",
+      "report_id": "653481",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653481",
+      "tp_prev": 350000,
+      "tp_change_pct": 42.9,
+      "direction": "up"
+    },
+    {
+      "date": "2026-10-30",
       "code": "034020",
       "name": "두산에너빌리티",
       "title": "두산에너빌리티(034020) 시장과 산업의 시차. 2026 SMR 첫걸음. 2H27 원전 수 주 확대 본격화",
@@ -8853,21 +8913,6 @@
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653474",
       "tp_prev": 109000,
       "tp_change_pct": -22.0,
-      "direction": "down"
-    },
-    {
-      "date": "2026-10-30",
-      "code": "034020",
-      "name": "두산에너빌리티",
-      "title": "두산에너빌리티(034020) 펀더멘털은 견고, 노이즈로 인한 일시적 주가 하락",
-      "tp": 80000,
-      "opinion": "Buy",
-      "broker": "유진투자증권",
-      "analyst": "황성현",
-      "report_id": "653471",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653471",
-      "tp_prev": 85000,
-      "tp_change_pct": -5.9,
       "direction": "down"
     },
     {
@@ -9064,21 +9109,6 @@
       "tp_prev": 520000,
       "tp_change_pct": null,
       "direction": "flat"
-    },
-    {
-      "date": "2026-10-30",
-      "code": "005930",
-      "name": "삼성전자",
-      "title": "삼성전자(005930) 결국 제자리를 찾아갈 것",
-      "tp": 500000,
-      "opinion": "Buy",
-      "broker": "대신증권",
-      "analyst": "류형근",
-      "report_id": "653481",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653481",
-      "tp_prev": 350000,
-      "tp_change_pct": 42.9,
-      "direction": "up"
     },
     {
       "date": "2026-10-30",
@@ -9937,21 +9967,6 @@
     },
     {
       "date": "2026-10-27",
-      "code": "108490",
-      "name": "로보티즈",
-      "title": "로보티즈(108490) 연간 출하량보다 많은 공급 계약이 시작",
-      "tp": 350000,
-      "opinion": "Buy",
-      "broker": "한화투자증권",
-      "analyst": "김성래",
-      "report_id": "653301",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653301",
-      "tp_prev": 350000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-10-27",
       "code": "483650",
       "name": "달바글로벌",
       "title": "달바글로벌(483650) 원화 강세에도 수익성 방어",
@@ -9962,6 +9977,21 @@
       "report_id": "653306",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653306",
       "tp_prev": 240000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-10-27",
+      "code": "108490",
+      "name": "로보티즈",
+      "title": "로보티즈(108490) 연간 출하량보다 많은 공급 계약이 시작",
+      "tp": 350000,
+      "opinion": "Buy",
+      "broker": "한화투자증권",
+      "analyst": "김성래",
+      "report_id": "653301",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653301",
+      "tp_prev": 350000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -10324,21 +10354,6 @@
       "tp_prev": 25000,
       "tp_change_pct": null,
       "direction": "flat"
-    },
-    {
-      "date": "2026-10-23",
-      "code": "028050",
-      "name": "삼성E&A",
-      "title": "삼성E&A(028050) 건설업종 시총 1위의 위엄",
-      "tp": 82000,
-      "opinion": "Buy",
-      "broker": "유진투자증권",
-      "analyst": "류태환",
-      "report_id": "653218",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653218",
-      "tp_prev": 75000,
-      "tp_change_pct": 9.3,
-      "direction": "up"
     },
     {
       "date": "2026-10-23",
@@ -15496,6 +15511,18 @@
     },
     {
       "date": "2026-07-20",
+      "code": "445090",
+      "name": "에이직랜드",
+      "title": "에이직랜드: 장기 양산 가시성 확보",
+      "tp": null,
+      "opinion": "",
+      "broker": "신한투자증권",
+      "analyst": "허성규,이채윤",
+      "report_id": "1114091",
+      "source": "fnguide"
+    },
+    {
+      "date": "2026-07-20",
       "code": "058610",
       "name": "에스피지",
       "title": "국내 유일의 휴머노이드 정밀 감속기 Full Line-Up",
@@ -15702,18 +15729,6 @@
       "broker": "하나증권",
       "analyst": "심은주,고찬결",
       "report_id": "1113948",
-      "source": "fnguide"
-    },
-    {
-      "date": "2026-07-20",
-      "code": "445090",
-      "name": "에이직랜드",
-      "title": "에이직랜드: 장기 양산 가시성 확보",
-      "tp": null,
-      "opinion": "",
-      "broker": "신한투자증권",
-      "analyst": "허성규,이채윤",
-      "report_id": "1114091",
       "source": "fnguide"
     },
     {
@@ -17089,6 +17104,18 @@
     },
     {
       "date": "2026-07-09",
+      "code": "445090",
+      "name": "에이직랜드",
+      "title": "하이닉스가 선택한 eSSD 파트너, 방향은 정해졌다",
+      "tp": null,
+      "opinion": "",
+      "broker": "하나증권",
+      "analyst": "권태우,윤채리",
+      "report_id": "1111448",
+      "source": "fnguide"
+    },
+    {
+      "date": "2026-07-09",
       "code": "437730",
       "name": "삼현",
       "title": "로봇 액추에이터 AXLON 출시회 Takeaways",
@@ -17121,18 +17148,6 @@
       "broker": "키움증권",
       "analyst": "이한결",
       "report_id": "1111537",
-      "source": "fnguide"
-    },
-    {
-      "date": "2026-07-09",
-      "code": "445090",
-      "name": "에이직랜드",
-      "title": "하이닉스가 선택한 eSSD 파트너, 방향은 정해졌다",
-      "tp": null,
-      "opinion": "",
-      "broker": "하나증권",
-      "analyst": "권태우,윤채리",
-      "report_id": "1111448",
       "source": "fnguide"
     },
     {
@@ -19574,7 +19589,7 @@
     "011200": 23000,
     "051600": 49000,
     "251970": 108000,
-    "000120": 100000,
+    "000120": 90000,
     "060720": 19000,
     "005090": 86000,
     "010060": 300000,
