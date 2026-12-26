@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25 08:58",
+  "updated": "2026-12-26 08:44",
   "date": "2026-12-24",
   "count": 1365,
   "tp_up_count": 0,
-  "tp_down_count": 1,
+  "tp_down_count": 0,
   "reports": [
     {
       "date": "2026-12-24",
@@ -91,9 +91,9 @@
       "analyst": "이재혁",
       "report_id": "655145",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655145",
-      "tp_prev": 100000,
-      "tp_change_pct": -10.0,
-      "direction": "down"
+      "tp_prev": 90000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-23",
@@ -382,6 +382,21 @@
     },
     {
       "date": "2026-12-18",
+      "code": "028050",
+      "name": "삼성E&A",
+      "title": "삼성E&A(028050) 모든 것이 청신호!",
+      "tp": 85000,
+      "opinion": "Buy",
+      "broker": "유안타증권",
+      "analyst": "김도엽",
+      "report_id": "655030",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655030",
+      "tp_prev": 85000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-18",
       "code": "017670",
       "name": "SK텔레콤",
       "title": "SK텔레콤(017670) 실적은 쉬어가도 방향은 그대로",
@@ -392,6 +407,21 @@
       "report_id": "655042",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655042",
       "tp_prev": 107000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-18",
+      "code": "034020",
+      "name": "두산에너빌리티",
+      "title": "두산에너빌리티(034020) 가스터빈은 이미 든든하고, 원전이 상방을 연다!",
+      "tp": 86000,
+      "opinion": "Buy",
+      "broker": "유안타증권",
+      "analyst": "김도엽",
+      "report_id": "655033",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655033",
+      "tp_prev": 86000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -422,21 +452,6 @@
       "report_id": "655021",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655021",
       "tp_prev": null,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-12-18",
-      "code": "028050",
-      "name": "삼성E&A",
-      "title": "삼성E&A(028050) 모든 것이 청신호!",
-      "tp": 85000,
-      "opinion": "Buy",
-      "broker": "유안타증권",
-      "analyst": "김도엽",
-      "report_id": "655030",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655030",
-      "tp_prev": 85000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -497,21 +512,6 @@
       "report_id": "655031",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655031",
       "tp_prev": 128000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-12-18",
-      "code": "034020",
-      "name": "두산에너빌리티",
-      "title": "두산에너빌리티(034020) 가스터빈은 이미 든든하고, 원전이 상방을 연다!",
-      "tp": 86000,
-      "opinion": "Buy",
-      "broker": "유안타증권",
-      "analyst": "김도엽",
-      "report_id": "655033",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655033",
-      "tp_prev": 86000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -2347,6 +2347,21 @@
     },
     {
       "date": "2026-11-24",
+      "code": "028050",
+      "name": "삼성E&A",
+      "title": "삼성E&A(028050) 불확실성의 시대, 가장 확실한 성장 스토리",
+      "tp": 84000,
+      "opinion": "Buy",
+      "broker": "대신증권",
+      "analyst": "이혜진",
+      "report_id": "654486",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654486",
+      "tp_prev": 84000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-24",
       "code": "017670",
       "name": "SK텔레콤",
       "title": "SK텔레콤(017670) AIDC 테넌트 가시화가 본격화될 2027년",
@@ -2372,21 +2387,6 @@
       "report_id": "654502",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654502",
       "tp_prev": 19500,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-24",
-      "code": "028050",
-      "name": "삼성E&A",
-      "title": "삼성E&A(028050) 불확실성의 시대, 가장 확실한 성장 스토리",
-      "tp": 84000,
-      "opinion": "Buy",
-      "broker": "대신증권",
-      "analyst": "이혜진",
-      "report_id": "654486",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654486",
-      "tp_prev": 84000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -2542,6 +2542,21 @@
     },
     {
       "date": "2026-11-23",
+      "code": "000120",
+      "name": "CJ대한통운",
+      "title": "CJ대한통운(000120) 실적 회복 예상되나, 단가 회복 시점은 여전히 불확실",
+      "tp": 100000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "리서치센터",
+      "report_id": "654475",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654475",
+      "tp_prev": 100000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-23",
       "code": "010130",
       "name": "고려아연",
       "title": "고려아연(010130) 본격 성장은 28년 이후, 중장기 최선호주",
@@ -2657,21 +2672,6 @@
       "report_id": "654432",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654432",
       "tp_prev": null,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-23",
-      "code": "000120",
-      "name": "CJ대한통운",
-      "title": "CJ대한통운(000120) 실적 회복 예상되나, 단가 회복 시점은 여전히 불확실",
-      "tp": 100000,
-      "opinion": "Buy",
-      "broker": "iM증권",
-      "analyst": "리서치센터",
-      "report_id": "654475",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654475",
-      "tp_prev": 100000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -3217,6 +3217,21 @@
     },
     {
       "date": "2026-11-17",
+      "code": "034730",
+      "name": "SK",
+      "title": "SK(034730) SK로 집중되는 AI 현금흐름",
+      "tp": 650000,
+      "opinion": "Buy",
+      "broker": "한화투자증권",
+      "analyst": "이진협",
+      "report_id": "654306",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654306",
+      "tp_prev": 880000,
+      "tp_change_pct": -26.1,
+      "direction": "down"
+    },
+    {
+      "date": "2026-11-17",
       "code": "420770",
       "name": "기가비스",
       "title": "기가비스(420770) 예상보다 더 많이, 더 길게",
@@ -3288,21 +3303,6 @@
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654302",
       "tp_prev": 342000,
       "tp_change_pct": -3.5,
-      "direction": "down"
-    },
-    {
-      "date": "2026-11-17",
-      "code": "034730",
-      "name": "SK",
-      "title": "SK(034730) SK로 집중되는 AI 현금흐름",
-      "tp": 650000,
-      "opinion": "Buy",
-      "broker": "한화투자증권",
-      "analyst": "이진협",
-      "report_id": "654306",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654306",
-      "tp_prev": 880000,
-      "tp_change_pct": -26.1,
       "direction": "down"
     },
     {
@@ -5452,6 +5452,21 @@
     },
     {
       "date": "2026-11-11",
+      "code": "000120",
+      "name": "CJ대한통운",
+      "title": "CJ대한통운(000120) 외형 성장에도 아쉬운 수익성",
+      "tp": 100000,
+      "opinion": "Buy",
+      "broker": "유안타증권",
+      "analyst": "최지운",
+      "report_id": "654051",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654051",
+      "tp_prev": 110000,
+      "tp_change_pct": -9.1,
+      "direction": "down"
+    },
+    {
+      "date": "2026-11-11",
       "code": "079550",
       "name": "LIG디펜스앤에어로스페이스",
       "title": "LIG디펜스앤에어로스페이스(079550) 가능성 높은 주가 반등 조건 두 가지",
@@ -5569,21 +5584,6 @@
       "tp_prev": 16000,
       "tp_change_pct": 6.2,
       "direction": "up"
-    },
-    {
-      "date": "2026-11-11",
-      "code": "000120",
-      "name": "CJ대한통운",
-      "title": "CJ대한통운(000120) 외형 성장에도 아쉬운 수익성",
-      "tp": 100000,
-      "opinion": "Buy",
-      "broker": "유안타증권",
-      "analyst": "최지운",
-      "report_id": "654051",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654051",
-      "tp_prev": 110000,
-      "tp_change_pct": -9.1,
-      "direction": "down"
     },
     {
       "date": "2026-11-11",
@@ -11122,6 +11122,21 @@
     },
     {
       "date": "2026-10-14",
+      "code": "083650",
+      "name": "비에이치아이",
+      "title": "비에이치아이(083650) 수주는 숨 고르기, 실적은 역대급",
+      "tp": 120000,
+      "opinion": "Buy",
+      "broker": "유안타증권",
+      "analyst": "김도엽",
+      "report_id": "652933",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652933",
+      "tp_prev": 120000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-10-14",
       "code": "001440",
       "name": "대한전선",
       "title": "대한전선(001440) 환율하락에도 펀더멘털 개선은 지속",
@@ -11162,21 +11177,6 @@
       "report_id": "652915",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652915",
       "tp_prev": 13000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-10-14",
-      "code": "083650",
-      "name": "비에이치아이",
-      "title": "비에이치아이(083650) 수주는 숨 고르기, 실적은 역대급",
-      "tp": 120000,
-      "opinion": "Buy",
-      "broker": "유안타증권",
-      "analyst": "김도엽",
-      "report_id": "652933",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652933",
-      "tp_prev": 120000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -18046,18 +18046,6 @@
     },
     {
       "date": "2026-07-03",
-      "code": "035250",
-      "name": "강원랜드",
-      "title": "2Q 예상 OP 576억원(-1% YoY)",
-      "tp": 22000,
-      "opinion": "BUY",
-      "broker": "하나증권",
-      "analyst": "이기훈,김현수",
-      "report_id": "1110252",
-      "source": "fnguide"
-    },
-    {
-      "date": "2026-07-03",
       "code": "083650",
       "name": "비에이치아이",
       "title": "비에이치아이(083650) 1분기와 유사한 실적 흐름 예상",
@@ -18070,6 +18058,18 @@
       "tp_prev": 110000,
       "tp_change_pct": null,
       "direction": "flat"
+    },
+    {
+      "date": "2026-07-03",
+      "code": "035250",
+      "name": "강원랜드",
+      "title": "2Q 예상 OP 576억원(-1% YoY)",
+      "tp": 22000,
+      "opinion": "BUY",
+      "broker": "하나증권",
+      "analyst": "이기훈,김현수",
+      "report_id": "1110252",
+      "source": "fnguide"
     },
     {
       "date": "2026-07-03",
