@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30 10:14",
+  "updated": "2026-12-31 09:55",
   "date": "2026-12-30",
   "count": 1367,
   "tp_up_count": 0,
-  "tp_down_count": 0,
+  "tp_down_count": 1,
   "reports": [
     {
       "date": "2026-12-30",
@@ -61,9 +61,9 @@
       "analyst": "정해창",
       "report_id": "655180",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655180",
-      "tp_prev": 51000,
-      "tp_change_pct": -11.8,
-      "direction": "down"
+      "tp_prev": 45000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-29",
@@ -76,9 +76,9 @@
       "analyst": "정해창",
       "report_id": "655178",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655178",
-      "tp_prev": 74000,
-      "tp_change_pct": 14.9,
-      "direction": "up"
+      "tp_prev": 85000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-29",
@@ -91,9 +91,9 @@
       "analyst": "나승두",
       "report_id": "655188",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655188",
-      "tp_prev": 65000,
-      "tp_change_pct": 7.7,
-      "direction": "up"
+      "tp_prev": 70000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-29",
@@ -106,9 +106,9 @@
       "analyst": "정해창",
       "report_id": "655176",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655176",
-      "tp_prev": 35000,
-      "tp_change_pct": -2.9,
-      "direction": "down"
+      "tp_prev": 34000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-29",
@@ -121,9 +121,9 @@
       "analyst": "정해창",
       "report_id": "655181",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655181",
-      "tp_prev": 380000,
-      "tp_change_pct": -34.2,
-      "direction": "down"
+      "tp_prev": 250000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-29",
@@ -166,9 +166,9 @@
       "analyst": "정해창",
       "report_id": "655175",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655175",
-      "tp_prev": 12000,
-      "tp_change_pct": 8.3,
-      "direction": "up"
+      "tp_prev": 13000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-29",
@@ -202,51 +202,6 @@
     },
     {
       "date": "2026-12-28",
-      "code": "005380",
-      "name": "현대차",
-      "title": "현대차(005380) 실적보단 밸류에이션 매력도 부각이 중요할 ’27년",
-      "tp": 490000,
-      "opinion": "Buy",
-      "broker": "한화투자증권",
-      "analyst": "김성래",
-      "report_id": "655160",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655160",
-      "tp_prev": 600000,
-      "tp_change_pct": -18.3,
-      "direction": "down"
-    },
-    {
-      "date": "2026-12-28",
-      "code": "064760",
-      "name": "티씨케이",
-      "title": "티씨케이(064760) 높아지는 이익, 낮아지는 눈높이",
-      "tp": 250000,
-      "opinion": "Buy",
-      "broker": "유진투자증권",
-      "analyst": "손인준",
-      "report_id": "655153",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655153",
-      "tp_prev": 310000,
-      "tp_change_pct": -19.4,
-      "direction": "down"
-    },
-    {
-      "date": "2026-12-28",
-      "code": "000270",
-      "name": "기아",
-      "title": "기아(000270) 멀티플 반전 요소를 기다리는 ’27년",
-      "tp": 180000,
-      "opinion": "Buy",
-      "broker": "한화투자증권",
-      "analyst": "김성래",
-      "report_id": "655161",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655161",
-      "tp_prev": 120000,
-      "tp_change_pct": 50.0,
-      "direction": "up"
-    },
-    {
-      "date": "2026-12-28",
       "code": "051600",
       "name": "한전KPS",
       "title": "한전KPS(051600) 중장기 원전 정비 확대, 실적 턴어라운드 시작",
@@ -259,6 +214,66 @@
       "tp_prev": 49000,
       "tp_change_pct": null,
       "direction": "flat"
+    },
+    {
+      "date": "2026-12-28",
+      "code": "005380",
+      "name": "현대차",
+      "title": "현대차(005380) 실적보단 밸류에이션 매력도 부각이 중요할 ’27년",
+      "tp": 490000,
+      "opinion": "Buy",
+      "broker": "한화투자증권",
+      "analyst": "김성래",
+      "report_id": "655160",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655160",
+      "tp_prev": 490000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-28",
+      "code": "064760",
+      "name": "티씨케이",
+      "title": "티씨케이(064760) 높아지는 이익, 낮아지는 눈높이",
+      "tp": 250000,
+      "opinion": "Buy",
+      "broker": "유진투자증권",
+      "analyst": "손인준",
+      "report_id": "655153",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655153",
+      "tp_prev": 250000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-28",
+      "code": "000270",
+      "name": "기아",
+      "title": "기아(000270) 멀티플 반전 요소를 기다리는 ’27년",
+      "tp": 180000,
+      "opinion": "Buy",
+      "broker": "한화투자증권",
+      "analyst": "김성래",
+      "report_id": "655161",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655161",
+      "tp_prev": 180000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-28",
+      "code": "005930",
+      "name": "삼성전자",
+      "title": "삼성전자(005930) 타이밍보다는 밸류에이션으로 접근",
+      "tp": 290000,
+      "opinion": "Buy",
+      "broker": "iM증권",
+      "analyst": "고의영",
+      "report_id": "655172",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655172",
+      "tp_prev": 350000,
+      "tp_change_pct": -17.1,
+      "direction": "down"
     },
     {
       "date": "2026-12-24",
@@ -5212,6 +5227,21 @@
     },
     {
       "date": "2026-11-12",
+      "code": "356860",
+      "name": "티엘비",
+      "title": "티엘비(356860) 예상보다 훨씬 더 좋다",
+      "tp": 62000,
+      "opinion": "매수",
+      "broker": "IBK투자증권",
+      "analyst": "조은애",
+      "report_id": "654126",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654126",
+      "tp_prev": 62000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-11-12",
       "code": "036570",
       "name": "NC",
       "title": "NC(036570) 다음은 신작 가시성",
@@ -5627,21 +5657,6 @@
       "report_id": "654090",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654090",
       "tp_prev": null,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-11-12",
-      "code": "356860",
-      "name": "티엘비",
-      "title": "티엘비(356860) 예상보다 훨씬 더 좋다",
-      "tp": 62000,
-      "opinion": "매수",
-      "broker": "IBK투자증권",
-      "analyst": "조은애",
-      "report_id": "654126",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=654126",
-      "tp_prev": 62000,
       "tp_change_pct": null,
       "direction": "flat"
     },
@@ -6937,6 +6952,21 @@
     },
     {
       "date": "2026-11-06",
+      "code": "356860",
+      "name": "티엘비",
+      "title": "티엘비(356860) 여기도 SoCAMM, 기대 이상",
+      "tp": 47000,
+      "opinion": "Buy",
+      "broker": "메리츠증권",
+      "analyst": "양승수",
+      "report_id": "653832",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653832",
+      "tp_prev": 53000,
+      "tp_change_pct": -11.3,
+      "direction": "down"
+    },
+    {
+      "date": "2026-11-06",
       "code": "010130",
       "name": "고려아연",
       "title": "고려아연(010130) 3Q26 Review: 은 가격과 환율이 동시에 낮춘 이익",
@@ -7114,21 +7144,6 @@
       "tp_prev": 40000,
       "tp_change_pct": null,
       "direction": "flat"
-    },
-    {
-      "date": "2026-11-06",
-      "code": "356860",
-      "name": "티엘비",
-      "title": "티엘비(356860) 여기도 SoCAMM, 기대 이상",
-      "tp": 47000,
-      "opinion": "Buy",
-      "broker": "메리츠증권",
-      "analyst": "양승수",
-      "report_id": "653832",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653832",
-      "tp_prev": 53000,
-      "tp_change_pct": -11.3,
-      "direction": "down"
     },
     {
       "date": "2026-11-06",
@@ -9037,17 +9052,32 @@
     },
     {
       "date": "2026-10-30",
-      "code": "005930",
-      "name": "삼성전자",
-      "title": "삼성전자(005930) 결국 제자리를 찾아갈 것",
-      "tp": 500000,
+      "code": "073240",
+      "name": "금호타이어",
+      "title": "금호타이어(073240) 외생변수로 인한 부담과 기회",
+      "tp": 8000,
       "opinion": "Buy",
       "broker": "대신증권",
-      "analyst": "류형근",
-      "report_id": "653481",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653481",
-      "tp_prev": 350000,
-      "tp_change_pct": 42.9,
+      "analyst": "김귀연",
+      "report_id": "653479",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653479",
+      "tp_prev": 8300,
+      "tp_change_pct": -3.6,
+      "direction": "down"
+    },
+    {
+      "date": "2026-10-30",
+      "code": "073240",
+      "name": "금호타이어",
+      "title": "금호타이어(073240) 마진 방어 상에서 EU 반덤핑 관세 영향이라는 변수",
+      "tp": 8300,
+      "opinion": "Buy",
+      "broker": "한화투자증권",
+      "analyst": "김성래",
+      "report_id": "653502",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653502",
+      "tp_prev": 8000,
+      "tp_change_pct": 3.8,
       "direction": "up"
     },
     {
@@ -9259,36 +9289,6 @@
       "tp_prev": 8000,
       "tp_change_pct": null,
       "direction": "flat"
-    },
-    {
-      "date": "2026-10-30",
-      "code": "073240",
-      "name": "금호타이어",
-      "title": "금호타이어(073240) 외생변수로 인한 부담과 기회",
-      "tp": 8000,
-      "opinion": "Buy",
-      "broker": "대신증권",
-      "analyst": "김귀연",
-      "report_id": "653479",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653479",
-      "tp_prev": 8300,
-      "tp_change_pct": -3.6,
-      "direction": "down"
-    },
-    {
-      "date": "2026-10-30",
-      "code": "073240",
-      "name": "금호타이어",
-      "title": "금호타이어(073240) 마진 방어 상에서 EU 반덤핑 관세 영향이라는 변수",
-      "tp": 8300,
-      "opinion": "Buy",
-      "broker": "한화투자증권",
-      "analyst": "김성래",
-      "report_id": "653502",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653502",
-      "tp_prev": 8000,
-      "tp_change_pct": 3.8,
-      "direction": "up"
     },
     {
       "date": "2026-10-30",
@@ -19462,7 +19462,7 @@
   "tp_history": {
     "034730": 800000,
     "006260": 300000,
-    "005930": 350000,
+    "005930": 290000,
     "000660": 2300000,
     "032830": 370000,
     "000270": 180000,
