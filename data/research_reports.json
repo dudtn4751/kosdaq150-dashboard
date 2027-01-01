@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-31 09:55",
+  "updated": "2027-01-01 10:15",
   "date": "2026-12-30",
   "count": 1367,
   "tp_up_count": 0,
-  "tp_down_count": 1,
+  "tp_down_count": 0,
   "reports": [
     {
       "date": "2026-12-30",
@@ -271,9 +271,9 @@
       "analyst": "고의영",
       "report_id": "655172",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655172",
-      "tp_prev": 350000,
-      "tp_change_pct": -17.1,
-      "direction": "down"
+      "tp_prev": 290000,
+      "tp_change_pct": null,
+      "direction": "flat"
     },
     {
       "date": "2026-12-24",
@@ -367,6 +367,21 @@
     },
     {
       "date": "2026-12-23",
+      "code": "005930",
+      "name": "삼성전자",
+      "title": "삼성전자(005930) 목표주가를 건드릴 변수는 없다",
+      "tp": 350000,
+      "opinion": "매수",
+      "broker": "IBK투자증권",
+      "analyst": "김운호",
+      "report_id": "655115",
+      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655115",
+      "tp_prev": 350000,
+      "tp_change_pct": null,
+      "direction": "flat"
+    },
+    {
+      "date": "2026-12-23",
       "code": "017670",
       "name": "SK텔레콤",
       "title": "SK텔레콤(017670) AIDC를 위한 실탄은 충분",
@@ -422,21 +437,6 @@
       "report_id": "655123",
       "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655123",
       "tp_prev": 126000,
-      "tp_change_pct": null,
-      "direction": "flat"
-    },
-    {
-      "date": "2026-12-23",
-      "code": "005930",
-      "name": "삼성전자",
-      "title": "삼성전자(005930) 목표주가를 건드릴 변수는 없다",
-      "tp": 350000,
-      "opinion": "매수",
-      "broker": "IBK투자증권",
-      "analyst": "김운호",
-      "report_id": "655115",
-      "pdf_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=655115",
-      "tp_prev": 350000,
       "tp_change_pct": null,
       "direction": "flat"
     },
